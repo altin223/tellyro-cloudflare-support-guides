@@ -1,0 +1,3 @@
+# Files that stay in the repository but are NOT uploaded to Cloudflare (Workers static assets honour this file, like .gitignore).
+# blog-src/ = blog source + generator (the generated pages live in blog/ and are uploaded).
+blog-src/

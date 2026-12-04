@@ -1,0 +1,202 @@
+[
+  {
+    "slug": "fire-tv-stick-4k-2026-vs-4k-max",
+    "title": "Fire TV Stick 4K (2026) vs 4K Max: Check App Compatibility Before Buying",
+    "metaDescription": "Compare the 2026 Fire TV Stick 4K and the 2023 4K Max. Learn why Vega OS changes app compatibility and what to check before buying.",
+    "category": "Fire TV",
+    "order": 1,
+    "published": "2026-11-26",
+    "modified": "2026-11-26",
+    "sourceChecked": "2026-11-26",
+    "featuredOnHub": true,
+    "featuredOnHome": true,
+    "linkedFromInstallation": true,
+    "sources": [
+      {
+        "title": "Amazon Fire TV device specifications",
+        "url": "https://developer.amazon.com/docs/fire-tv/device-specifications-fire-tv-streaming-media-player?v=ftvstick4_2026"
+      },
+      {
+        "title": "Amazon Fire TV platform overview",
+        "url": "https://developer.amazon.com/docs/fire-tv/fire-os-overview"
+      },
+      {
+        "title": "Amazon Appstore Fire TV overview",
+        "url": "https://developer.amazon.com/apps-and-games/fire-tv"
+      }
+    ],
+    "body": "The 2026 Fire TV Stick 4K (third generation) and the Fire TV Stick 4K Max (second generation, 2023) may both play 4K video, but they run different operating systems. The newer standard 4K model runs Vega OS; the 2023 Max uses Android-based Fire OS. That difference matters more than the 4K label if you rely on a particular streaming player.\n\n## Which Fire TV Stick do you actually have?\n\n| Model | Operating system | What it means for apps |\n|---|---|---|\n| Fire TV Stick 4K, third generation (2026) | Vega OS | Needs a compatible Vega app |\n| Fire TV Stick HD (2026) | Vega OS | Needs a compatible Vega app |\n| Fire TV Stick 4K Select (2025) | Vega OS | Needs a compatible Vega app |\n| Fire TV Stick 4K Max, second generation (2023) | Fire OS | Android-based Fire TV app ecosystem |\n\nThe generation is essential. Retail listings sometimes shorten a product name to “Fire Stick 4K,” so check the exact product details rather than assuming every 4K stick behaves the same way.\n\n## Why your existing player might not transfer\n\nAn Android APK is built for Android-based systems. Vega OS does not run ordinary Android APKs. An app developer must make a compatible version available for the new platform. This also means instructions written for older Fire OS devices may not apply, even if the home screens look similar.\n\nIf you cannot find your player in the Amazon Appstore, don't assume a factory reset will fix it. Search for the exact app name, confirm your model with the app developer, and check whether the app is supported in your region. Avoid third-party downloads that claim to convert an APK into a Vega app.\n\n## A pre-purchase checklist\n\n1. Write down the exact names of the apps you use today.\n2. Confirm the model year and generation in the retailer's listing.\n3. Ask each app developer whether that model is supported.\n4. Check whether your television already offers a compatible native app.\n5. If you buy a device for a particular service, confirm compatibility before paying for a subscription.\n\nFor a household that uses only available mainstream apps, a Vega device may be perfectly suitable. If you depend on a specific Android-based player, a confirmed compatible Fire OS or Google TV device may be a better fit. Neither choice guarantees every app or service will work.\n\n## Frequently asked questions\n\n### Can an update turn a Vega device into Fire OS?\n\nDo not expect a normal software update or reset to change the device's operating-system family. Use supported software for your hardware.\n\n### Is the 2026 Fire TV Stick 4K automatically better than the 4K Max?\n\nNot for every viewer. Compare app support, connection options, display compatibility and price against your own requirements.\n\n### How can I check Tellyro compatibility?\n\nBefore buying, consult the [Tellyro installation guides](/installation) and contact the team through [Tellyro](/) with your exact model and operating system. App availability may change over time."
+  },
+  {
+    "slug": "fire-tv-app-not-in-amazon-appstore",
+    "title": "Why Your Streaming App Is Missing From the Fire TV Appstore",
+    "metaDescription": "A streaming app missing from Fire TV? Check the operating system, device generation, account region and official app availability before resetting.",
+    "category": "Fire TV",
+    "order": 2,
+    "published": "2026-11-26",
+    "modified": "2026-11-26",
+    "sourceChecked": "2026-11-26",
+    "featuredOnHub": false,
+    "featuredOnHome": true,
+    "linkedFromInstallation": true,
+    "sources": [
+      {
+        "title": "Amazon Fire TV developer platform",
+        "url": "https://developer.amazon.com/apps-and-games/fire-tv"
+      },
+      {
+        "title": "Amazon Fire OS overview",
+        "url": "https://developer.amazon.com/docs/fire-tv/fire-os-overview"
+      }
+    ],
+    "body": "If a streaming app appears on your phone but not on your Fire TV, the missing result does not necessarily mean the app has been removed everywhere. The television version, operating system, device compatibility and country availability can all affect what appears in the store.\n\n## Start with the exact device\n\nOpen Fire TV settings and look for device information, often under My Fire TV or Device & Software, then About. Menu names vary by software version. Write down the model, generation and software version. If you still have the product box or order history, compare the name there.\n\nNewer devices such as the 2026 Fire TV Stick HD and 2026 Fire TV Stick 4K use Vega OS. A Fire OS app designed for Android is not automatically compatible with Vega. Our [2026 Fire TV Stick 4K comparison](/blog/fire-tv-stick-4k-2026-vs-4k-max/) explains the difference.\n\n## Check the official store listing\n\nSearch for the exact name of the app from the Fire TV itself. Some products have separate mobile and television versions, with similar names and icons. Confirm the publisher before installing anything. Check the developer's official website or support page for Fire TV availability and supported generations.\n\nIf an app is listed online, but your TV does not offer an install button, the listing may not be available for your device or marketplace. Do not purchase an app on another platform until the developer confirms that the purchase will work on your Fire TV.\n\n## Rule out temporary store problems\n\nTry another familiar app in the store. If none of the listings open, confirm the device is online and signed into the intended Amazon account. Restart the device using its system menu, then check for software updates. If only one application is missing, compatibility or availability is more likely than a general connection problem.\n\nAvoid changing your account country merely to make a listing appear. Account-country changes can affect purchases and subscriptions, and availability restrictions may still apply.\n\n## What to do instead of resetting\n\n| What you see | Next step |\n|---|---|\n| No apps load | Check network and account sign-in |\n| Only one app is absent | Confirm publisher, model and region support |\n| App exists on Android but not Vega | Ask for a native compatible version |\n| App used to work | Check official support notices and current software |\n\nA factory reset erases local settings and is rarely the appropriate first response to a missing store listing. It cannot make an unsupported app compatible.\n\n## Frequently asked questions\n\n### Will an Android phone app always work on Fire TV?\n\nNo. Even on Android-based Fire OS, the app may lack TV navigation support or a compatible build.\n\n### Can I use a different streaming device?\n\nYes, if the service and player support it. Check your TV's built-in store, a compatible Google TV device or another supported platform before buying.\n\nIf you are setting up Tellyro, start with our [device installation guides](/installation). Share the full model name with support via [our website](/) before choosing an app."
+  },
+  {
+    "slug": "lg-tv-restart-app-efficient-memory-use",
+    "title": "LG TV Says “Restart the App to Ensure Efficient Memory Use”: What to Do",
+    "metaDescription": "Fix LG webOS memory warnings without immediately resetting your TV. Learn how to restart, remove unused apps and isolate recurring memory problems.",
+    "category": "Smart TV",
+    "order": 3,
+    "published": "2026-11-26",
+    "modified": "2026-11-26",
+    "sourceChecked": "2026-11-26",
+    "featuredOnHub": false,
+    "featuredOnHome": true,
+    "linkedFromInstallation": false,
+    "sources": [
+      {
+        "title": "LG low-memory troubleshooting",
+        "url": "https://www.lg.com/us/support/help-library/lg-tv-troubleshooting-low-memory-notifications-and-apps-not-working--20153165912773"
+      },
+      {
+        "title": "LG installing and deleting apps",
+        "url": "https://www.lg.com/us/support/help-library/how-to-install-delete-apps-on-your-lg-tv--20155331395481"
+      }
+    ],
+    "body": "When an LG TV displays “Restart the app to ensure efficient memory use,” the application may be running out of resources or the television may be struggling with the content it is trying to load. A memory warning is not the same as a slow internet connection. Start by freeing resources and checking whether the problem follows one app.\n\n## Restart before deleting anything\n\nExit the application and turn the television off. If it is safe to access the plug, disconnect the TV from power for about a minute, then reconnect it and open the affected app again. A full power restart is useful because standby may preserve parts of the previous session.\n\nTest a simple video before opening several apps in succession. If the warning disappears and does not return, a temporary resource issue is possible. If it returns immediately after the same action, continue with the checks below.\n\n## Remove apps you no longer use\n\nOpen the Home screen. On many webOS 6.0 and webOS 22 models, select the option to edit the app list, choose an unused app and use the delete icon. On some older models, highlight an app and hold the selection button until an edit or remove option appears. Available controls depend on the year of the TV.\n\nOnly delete apps you can download again if needed. Removing an app can remove local settings or sign-in data, so confirm that you have your credentials. Do not assume deleting an app automatically cancels a paid subscription.\n\n## Check whether the warning is limited to one app\n\nTry a second video app and, if relevant, the TV's web browser. If the browser fails only on a very complex website, the TV's browser or hardware may be struggling with newer web content. If a single streaming app always closes, check with that app's developer about your specific webOS version.\n\nOlder LG televisions may not be able to run newer application features reliably. Deleting apps can free storage, but it cannot increase the amount of physical RAM built into the TV. A compatible external streaming device may be a practical option for an otherwise working screen.\n\n## When to consider further action\n\nCheck for a supported TV software update. If multiple apps still close or the television restarts repeatedly even outside streaming, contact LG support. A full factory reset removes settings and accounts; save it for a later step when advised, not the first response.\n\n## Frequently asked questions\n\n### Does this warning mean the TV is broken?\n\nNot necessarily. A temporary resource shortage or incompatible app can also trigger it. Repeated restarts across unrelated apps warrant further investigation.\n\n### Can I add RAM to an LG Smart TV?\n\nGenerally, consumer televisions do not provide an ordinary user-upgradeable RAM slot. An external streaming device runs its own software using its own resources.\n\n### Does a faster internet plan fix memory warnings?\n\nNot directly. For problems limited to video buffering, use our [evening streaming buffering guide](/blog/streaming-buffers-only-at-night/) instead.\n\nFor compatible player setup, see the [Tellyro installation guides](/installation)."
+  },
+  {
+    "slug": "apple-tv-black-screen-when-starting-video",
+    "title": "Apple TV Goes Black for a Few Seconds When Starting a Video",
+    "metaDescription": "Learn why Apple TV briefly goes black when switching video formats, how Match Content works and when to investigate HDMI problems.",
+    "category": "Apple TV",
+    "order": 4,
+    "published": "2026-11-26",
+    "modified": "2026-11-26",
+    "sourceChecked": "2026-11-26",
+    "featuredOnHub": false,
+    "featuredOnHome": false,
+    "linkedFromInstallation": false,
+    "sources": [
+      {
+        "title": "Apple Match Content settings",
+        "url": "https://support.apple.com/en-gb/102277"
+      },
+      {
+        "title": "Apple TV black-screen troubleshooting",
+        "url": "https://support.apple.com/en-ie/108804"
+      }
+    ],
+    "body": "A short black screen when a film starts or a live stream changes format on Apple TV can be caused by the television switching its display mode. It is different from a picture that never comes back. If the image returns after a few seconds, start by checking Match Content before replacing your HDMI cable or resetting the box.\n\n## Why the picture temporarily disappears\n\nA menu and a film do not necessarily use the same refresh rate or dynamic range. Apple TV can adjust its video output to suit the programme. The television and any receiver or soundbar between the devices may need time to establish the new format. During that transition, the screen can briefly flicker or go blank.\n\nThis does not automatically indicate buffering or a problem with the streaming service. If audio and video resume normally, the display transition is a plausible explanation.\n\n## Test Match Content settings\n\nOpen Settings, then Video and Audio, then Match Content. You may see two options depending on your Apple TV model:\n\n- Match Dynamic Range adjusts the output to the content's dynamic range on supported Apple TV 4K models.\n- Match Frame Rate changes the output refresh rate to suit supported video frame rates.\n\nWrite down the original settings. Temporarily switch off one matching option and replay the same clip. If necessary, restore it and test the other option separately. Changing one setting at a time makes it easier to identify the trigger.\n\nLeaving matching off may reduce interruptions when starting videos, but can affect motion or how the original picture is presented. If you prefer accurate format matching, a short transition may be an acceptable trade-off.\n\n## If the screen stays black\n\nCheck the TV's input and make sure Apple TV has power. Reseat the HDMI cable at both ends with the equipment powered off. Try a known-good cable or another compatible input. If a receiver, HDMI switch or soundbar sits between Apple TV and the display, a temporary direct connection can help identify which component is involved.\n\nUse Apple support's model-specific recovery steps if the picture never returns. A persistent black screen requires different troubleshooting from a brief transition.\n\n## Frequently asked questions\n\n### Why does this happen with some videos but not others?\n\nVideos can use different refresh rates or dynamic ranges. Switching between those formats may cause the display to momentarily blank.\n\n### Is the streaming app broken?\n\nNot necessarily. Compare two apps using similar content. If the effect happens only when the video format changes, the display chain is a likely place to investigate.\n\n### Should I turn off Match Frame Rate permanently?\n\nOnly if the trade-off suits your preferences. Test both settings, record the originals and restore them if the change makes motion look worse.\n\nFor other streaming issues, browse the [Tellyro blog](/blog/) or the [installation guides](/installation)."
+  },
+  {
+    "slug": "roku-wifi-connected-but-no-internet",
+    "title": "Roku Connected to Wi-Fi but No Internet: How to Read the Network Test",
+    "metaDescription": "Roku says Wi-Fi is connected but apps will not load? Learn to interpret Check connection results and isolate the router, internet or app.",
+    "category": "Roku",
+    "order": 5,
+    "published": "2026-11-26",
+    "modified": "2026-11-26",
+    "sourceChecked": "2026-11-26",
+    "featuredOnHub": false,
+    "featuredOnHome": false,
+    "linkedFromInstallation": false,
+    "sources": [
+      {
+        "title": "Roku network connection test",
+        "url": "https://support.roku.com/article/check-your-network-connection"
+      },
+      {
+        "title": "Roku Wi-Fi troubleshooting",
+        "url": "https://support.roku.com/article/improve-your-wifi"
+      }
+    ],
+    "body": "A Roku device can connect to your wireless router without being able to reach the internet. That is why the Wi-Fi icon alone does not prove that streaming will work. Use the built-in connection test to distinguish a home-network problem from a wider internet or application issue.\n\n## Run the Roku connection test\n\nPress Home on the remote and go to Settings, Network, then Check connection. Roku tests communication with the local network and the internet separately. After the test, you can review network information under Settings, Network, About.\n\n| Result | What to investigate |\n|---|---|\n| Local network fails | Wi-Fi password, router distance, selected network |\n| Local network passes, internet fails | Router uplink, broadband outage, restricted network |\n| Both pass, weak signal | Wireless interference or coverage |\n| Both pass, one app fails | Application or service availability |\n\nThis table is a troubleshooting starting point, not proof of a single cause.\n\n## If the router works but the internet does not\n\nConnect a phone to the same Wi-Fi network and temporarily disable mobile data, then try a public website. If the phone cannot load it either, the internet connection or router is a likely cause. Check for an outage using another available connection, or contact your internet provider.\n\nIf you can safely restart your router, disconnect its power, wait roughly 30 seconds, and reconnect it. This temporarily interrupts the network for everyone in the household. Wait for the router to return online before retesting Roku.\n\n## If the connection passes but playback stutters\n\nTry a second app. If multiple apps buffer, move the device or router to improve signal and reduce obstructions. A nearby 5 GHz network may perform better, while 2.4 GHz can sometimes reach farther through walls. If your Roku model supports Ethernet, a wired test is a useful comparison.\n\nA hotel or guest network may require a sign-in page or impose restrictions. Follow the network operator's supported connection process rather than attempting to bypass it.\n\n## When only one app fails\n\nA successful network test does not guarantee the availability of every channel or app. Check the app's official support information, software updates and regional availability. Avoid deleting it until you confirm that you can install it again.\n\n## Frequently asked questions\n\n### Is a factory reset necessary?\n\nUsually not for a first network check. Try connection tests, a restart and a second app before considering a reset that removes your settings.\n\n### Does strong Wi-Fi mean fast internet?\n\nNo. Signal strength measures the local wireless link. Your broadband connection can still be slow or unavailable.\n\nFor problems that happen mainly in the evening, read our [streaming buffering checklist](/blog/streaming-buffers-only-at-night/). For Tellyro, confirm current device support using [our website](/) before subscribing."
+  },
+  {
+    "slug": "google-tv-app-keeps-returning-to-home-screen",
+    "title": "Google TV App Keeps Returning to the Home Screen: Fixes to Try",
+    "metaDescription": "Find out why an app closes back to the Google TV home screen. Try a force stop, cache cleanup, updates and storage checks before clearing data.",
+    "category": "Google TV",
+    "order": 6,
+    "published": "2026-11-26",
+    "modified": "2026-11-26",
+    "sourceChecked": "2026-11-26",
+    "featuredOnHub": false,
+    "featuredOnHome": false,
+    "linkedFromInstallation": false,
+    "sources": [
+      {
+        "title": "Google TV app crash help",
+        "url": "https://support.google.com/googletv/answer/12364422?hl=en-ie"
+      },
+      {
+        "title": "Google TV troubleshooting",
+        "url": "https://support.google.com/googletv/answer/10070482"
+      },
+      {
+        "title": "Google streaming device storage",
+        "url": "https://support.google.com/chromecast/answer/11276506?hl=en-AU"
+      }
+    ],
+    "body": "When an app opens briefly and then sends you back to the Google TV home screen, it may have crashed. The issue could be a temporary app process, damaged cached files, limited storage or a compatibility problem. Start with changes that preserve your login and settings.\n\n## Check whether it is really an app crash\n\nOpen a second application and play a short video. If the second app works normally, concentrate on the first one. If the whole device restarts, freezes or returns to the home screen across several apps, check system software, available storage and power as well.\n\nIf the television returns home whenever you press a particular remote button, test whether the button is sticking. A remote problem is different from an app closing on its own.\n\n## Force stop and clear the cache\n\nGo to Settings, then Apps, and choose the affected app. You may need to select See all apps first. Where available, choose Force stop, confirm, and open the app again. If it still closes, return to its app information and clear its cache.\n\nCache cleanup removes temporary files. It normally preserves sign-in information, but the next launch may take longer while the app rebuilds its cache. Do not choose Clear data by mistake; that can remove local settings and account information.\n\n## Check updates and free storage\n\nLook for app updates in the device's supported app store. Then check the device's system settings for a software update and restart the device after it finishes. Menu names differ between Google TV televisions, Chromecast with Google TV and other streaming boxes.\n\nIf storage is almost full, remove apps you do not use. Do not delete a player you cannot easily reinstall. If many apps are updating in the background, give the device time to finish before comparing performance.\n\n## Clear data only when you are ready\n\nIf the app still closes, confirm that you have your login details and any activation information. Clearing data or reinstalling may remove locally saved preferences, lists or favourites. Ask the app provider about backups if those matter to you.\n\nIf a clean installation fails only on one model, send the developer the device name, system version, app version and what you were doing immediately before the crash. Do not send passwords or full access links in public posts.\n\n## Frequently asked questions\n\n### Will clearing cache delete my account?\n\nTypically no. Clearing data is the more disruptive option and may sign you out.\n\n### Should I factory reset Google TV?\n\nOnly as a later step for persistent device-wide issues, after protecting important settings and checking official guidance.\n\nIf you need help with a compatible streaming player, start with the [Tellyro installation guides](/installation). Also see our [Fire TV app availability guide](/blog/fire-tv-app-not-in-amazon-appstore/) if you are considering switching devices."
+  },
+  {
+    "slug": "streaming-buffers-only-at-night",
+    "title": "Streaming Buffers Only at Night? A Practical Evening Troubleshooting Checklist",
+    "metaDescription": "Streaming fine during the day but buffering at night? Compare devices, Wi-Fi, wired connections and apps to narrow down the cause.",
+    "category": "Troubleshooting",
+    "order": 7,
+    "published": "2026-11-26",
+    "modified": "2026-11-26",
+    "sourceChecked": "2026-11-26",
+    "featuredOnHub": false,
+    "featuredOnHome": false,
+    "linkedFromInstallation": false,
+    "sources": [
+      {
+        "title": "Roku Wi-Fi connection advice",
+        "url": "https://support.roku.com/article/improve-your-wifi"
+      },
+      {
+        "title": "Google streaming video quality troubleshooting",
+        "url": "https://support.google.com/chromecast/answer/15713101?hl=en-GB"
+      }
+    ],
+    "body": "If streaming works in the morning but repeatedly buffers in the evening, do not assume the problem is your internet speed or the streaming provider alone. Household downloads, crowded Wi-Fi, broadband congestion and demand on a particular streaming service can produce similar symptoms.\n\n## Compare the same setup at two times\n\nRun a connection or speed test near the television during a quiet period and again when the buffering starts. Use the same device, network and test method if possible. Record the results rather than relying on the speed advertised in your internet contract.\n\nA phone sitting beside the television is useful when the TV has no test tool, although its Wi-Fi hardware may perform differently. If available, use the player's built-in connection test as well.\n\n## Change one variable at a time\n\n| Test | What the result may suggest |\n|---|---|\n| Try a different app | Whether the issue affects one service or many |\n| Pause large downloads and cloud backups | Whether household activity is contributing |\n| Try Ethernet on a supported device | Whether Wi-Fi is a factor |\n| Try a lower video quality setting | Whether bandwidth or processing load contributes |\n| Compare the same stream at two times | Whether the issue follows a recurring schedule |\n\nThese tests are clues, not definitive diagnoses. For example, a lower-quality stream working does not prove that your internet provider is responsible.\n\n## Check the wireless environment\n\nA television behind a wall or inside furniture may have a weaker connection than a phone near the router. If your device supports both 2.4 GHz and 5 GHz networks, test both. Use a wired connection for comparison when the hardware supports it. Avoid installing untrusted “internet booster” applications.\n\nIf a wired connection also slows down in several apps during the same period, ask your internet provider to investigate using the recorded times and test results. If only one streaming service or programme fails, report the specific playback problem to that service.\n\n## Keep a short incident log\n\nRecord the local time, time zone, affected device, app version, programme or channel, video quality, network type and whether another app worked. Include a screenshot of any error, but hide login details. Two or three comparable tests are more useful than a vague report that everything is slow.\n\n## Frequently asked questions\n\n### Can fast internet still buffer?\n\nYes. Momentary connection drops, service issues and device limitations can affect playback even when an average speed test is high.\n\n### Will restarting the router fix evening congestion?\n\nIt can help a local temporary problem, but it cannot guarantee relief from congestion elsewhere. Test before and after to see whether it makes a difference.\n\nIf you use Roku, follow our [network test walkthrough](/blog/roku-wifi-connected-but-no-internet/). For Tellyro assistance, contact the team through [our website](/) with your incident log."
+  },
+  {
+    "slug": "lg-tv-app-works-on-hotspot-not-wifi",
+    "title": "LG TV Streaming App Works on a Hotspot but Not Home Wi-Fi",
+    "metaDescription": "An LG TV app loads on mobile hotspot but not your home network? Use this comparison to troubleshoot router settings, connectivity and app issues.",
+    "category": "Smart TV",
+    "order": 8,
+    "published": "2026-11-26",
+    "modified": "2026-11-26",
+    "sourceChecked": "2026-11-26",
+    "featuredOnHub": false,
+    "featuredOnHome": false,
+    "linkedFromInstallation": false,
+    "sources": [
+      {
+        "title": "LG streaming app freezing troubleshooting",
+        "url": "https://www.lg.com/us/support/help-library/how-to-fix-a-streaming-app-that-freezes-on-your-lg-tv-CT10000018-20155578101936"
+      },
+      {
+        "title": "LG TV network troubleshooting",
+        "url": "https://www.lg.com/us/support/help-library/if-you-experience-network-issues-on-your-lg-tv-CT10000018-20155484795878"
+      }
+    ],
+    "body": "If a streaming app on your LG television opens when connected to a phone hotspot but freezes on your home Wi-Fi, the comparison points toward a difference between the two networks. It is not conclusive proof that your router or internet provider is at fault, but it can help you avoid unnecessary app reinstalls.\n\n## Run a short, controlled hotspot test\n\nTurn on your phone's personal hotspot if your mobile plan permits it. Check data charges before playing video. On many LG TVs from 2021 onward, network options can be found in Settings, All Settings, General, Network, then Internet Connection and Wi-Fi Connection. Older software may arrange these options differently.\n\nConnect the TV to the hotspot, open the affected app and play a short sample. Note whether it signs in, loads menus and starts video. Reconnect the TV to your home network and repeat the same test. Use the same account and content, and avoid changing app settings between tests.\n\n## Interpret the difference\n\n| Home Wi-Fi | Hotspot | Next step |\n|---|---|---|\n| Fails | Works | Investigate the home network and its internet path |\n| Fails | Fails | Check app availability, TV software and device compatibility |\n| Works | Fails | Check hotspot coverage, mobile data and tethering limits |\n| Works | Works | Monitor for intermittent problems |\n\nA hotspot uses a different wireless link and often a different internet provider. A successful test does not isolate exactly which difference matters.\n\n## Investigate the home network\n\nFirst verify that the TV joined your intended network rather than an extender or guest network with restrictions. Test another app on the television. If you have a supported Ethernet port, compare the wired connection with home Wi-Fi.\n\nRestart the router if it is safe to interrupt the household connection. Check for official firmware updates and contact the router manufacturer or internet provider if needed. If you use custom filtering or DNS settings, ask the network administrator to verify that they are configured correctly. Do not disable security controls indiscriminately.\n\nIf multiple devices on your home network cannot access the same service, share that observation with the service and your internet provider. If the problem follows just one LG app, ask its developer about the TV model and software version.\n\n## Frequently asked questions\n\n### Does the hotspot test prove my ISP is blocking an app?\n\nNo. Wireless quality, routing, name resolution and other factors can differ between networks. Further evidence is needed to establish the cause.\n\n### Should I leave my TV on mobile data?\n\nNot necessarily. Video may consume substantial data and the hotspot may be less stable than fixed broadband. Use it briefly as a diagnostic tool.\n\n### What if I see a memory warning instead?\n\nRead our [LG TV memory warning guide](/blog/lg-tv-restart-app-efficient-memory-use/). For player setup, visit the [Tellyro installation guides](/installation)."
+  }
+]

@@ -46,7 +46,7 @@
    <div class="fld"><label for="o-name"><span data-t="name">Full name</span> <span class="req" aria-hidden="true">*</span></label><input id="o-name" autocomplete="name" maxlength="80" required aria-describedby="e-name"><p class="err" id="e-name"></p></div>
    <div class="fld"><label for="o-email"><span data-t="email">Email address</span> <span class="req" aria-hidden="true">*</span></label><input id="o-email" type="email" autocomplete="email" maxlength="120" required aria-describedby="e-email"><p class="err" id="e-email"></p></div>
    <div class="fld full" id="w-acct" hidden><label for="o-acct"><span data-t="acct">Account to renew</span> <span class="req" aria-hidden="true">*</span></label><p class="hint" id="h-acct" data-t="acctHint">Enter the username from your Tellyro login details, or the email address your subscription is registered to.</p><input id="o-acct" maxlength="120" autocomplete="off" spellcheck="false" aria-describedby="h-acct e-acct"><p class="err" id="e-acct"></p></div>
-   <div class="fld full"><label for="o-msg" data-t="msg">Message (optional)</label><textarea id="o-msg" rows="3" maxlength="500"></textarea></div>
+   <div class="fld full"><button type="button" class="msg-add" id="o-msg-open" aria-expanded="false" aria-controls="o-msg-box" data-t="msgAdd">Add a message (optional)</button><div id="o-msg-box" hidden><label for="o-msg" data-t="msg">Message (optional)</label><textarea id="o-msg" rows="3" maxlength="500"></textarea></div></div>
   </div>
   <p class="fine"><span data-t="reqNote">* Required.</span> <span data-t="privNote">How we use your details:</span> <a href="privacy.html" data-t="privacy">Privacy Policy</a></p>
  </section>
@@ -58,11 +58,12 @@
  <dl class="sum offer-sum" id="s-offer" hidden><div><dt data-t="offOrig">Original price</dt><dd id="s-orig"></dd></div><div class="disc"><dt id="s-disc-l"></dt><dd id="s-disc"></dd></div></dl>
  <div class="total"><span data-t="total">Total price</span><strong id="s-price"></strong><small data-t="totalSub">USD · for the full duration</small></div>
  <h3 class="next-h" data-t="nextH">What happens next</h3>
- <ol class="next"><li data-t="next1">We save your request. Nothing is charged.</li><li data-t="next2">You message us on WhatsApp or Telegram. We prepare the message for you.</li><li data-t="next3">Our team confirms the payment options with you, then activates or extends your plan.</li></ol>
+ <ol class="next"><li data-t="next1">We save your request. Nothing is charged.</li><li data-t="next2">You message us on WhatsApp or Telegram. We prepare the message for you.</li><li data-t="next3">Our team confirms the payment options with you, then activates or extends your plan. You should then receive your login details and expiry date by email.</li></ol>
  <div id="o-ts" class="ts" hidden></div>
  <div id="o-err" class="o-err" role="alert" hidden></div>
  <button class="btn p submit" type="submit" id="o-submit"><span id="o-submit-t" data-t="submit">Submit Request</span></button>
  <p class="fine center" data-t="noPay">Submitting sends a request only. No payment is taken on this website.</p>
+ <p class="fine center"><span data-t="refundNote">You can request a refund within the first three days after activation.</span> <a href="terms.html" data-t="termsBeforePay">Read the Terms of Service before you pay.</a></p>
 </div></aside>
 </form>
 

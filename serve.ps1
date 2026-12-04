@@ -20,8 +20,17 @@ try {
     $ctx = $listener.GetContext()
     $res = $ctx.Response
     $path = [Uri]::UnescapeDataString($ctx.Request.Url.AbsolutePath).TrimStart('/')
+    # Cloudflare redirects a folder address without the closing slash (/blog -> /blog/): do the same here
+    $dirPath = [System.IO.Path]::GetFullPath((Join-Path $root $path))
+    if ($path -ne '' -and -not $path.EndsWith('/') -and $dirPath.StartsWith($root) -and (Test-Path $dirPath -PathType Container) -and (Test-Path (Join-Path $dirPath 'index.html') -PathType Leaf)) {
+      $res.StatusCode = 307; $res.RedirectLocation = "/$path/"; $res.Close()
+      Write-Host ("307 {0} -> /{1}/" -f $ctx.Request.Url.AbsolutePath, $path)
+      continue
+    }
     if ($path -eq '' -or $path.EndsWith('/')) { $path += 'index.html' }
     $file = [System.IO.Path]::GetFullPath((Join-Path $root $path))
+    # blog-src/ and .assetsignore are not uploaded to Cloudflare (see .assetsignore), so the preview hides them too
+    if ($path -like 'blog-src*' -or $path -eq '.assetsignore') { $file = Join-Path $root '__not_served__' }
     # Cloudflare serves /installation for installation.html: do the same here
     if (-not (Test-Path $file -PathType Leaf) -and -not [System.IO.Path]::GetExtension($file) -and (Test-Path "$file.html" -PathType Leaf)) { $file = "$file.html" }
 

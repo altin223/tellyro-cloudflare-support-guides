@@ -131,3 +131,7 @@ footer .wrap{display:flex;gap:20px;align-items:center;justify-content:space-betw
 .o-banner.warn{background:rgba(255,196,87,.1);border-color:rgba(255,196,87,.5);color:#ffe7b3}
 .offer-sum{margin:12px 0 0}.offer-sum .disc dd{color:#7be0b0}
 .logo img,.brand img{display:block;width:auto;height:34px}.logo picture,.brand picture{display:block}@media(max-width:530px){.logo img,.brand img{height:30px}}
+.msg-add{justify-self:start;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px dashed rgba(62,166,255,.55);background:rgba(62,166,255,.07);color:#8dcaff;font-family:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.msg-add::before{content:"+";font-size:19px;font-weight:600;line-height:1}
+.msg-add:hover{border-color:#3ea6ff;color:#fff}
+.msg-add:focus-visible{outline:2px solid #3ea6ff;outline-offset:3px}

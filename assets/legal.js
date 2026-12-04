@@ -1,176 +1,378 @@
-/* Tellyro legal pages: English is included in HTML for no-JS visitors and crawlers.
-   This file provides concise, human-readable translations of the material terms. */
+/* Tellyro legal pages. The English text lives in privacy.html and terms.html, so it stays readable without
+   JavaScript. This file holds the five translations. Each one mirrors the English section by section and block by
+   block: when a fact changes, change it in the HTML and in all five languages, and update the date in both places. */
 (()=>{
 'use strict';
 const locales=['en','de','tr','fr','es','it'];
 const ux={
- de:{home:'Startseite',back:'Zur Website',on:'Auf dieser Seite',jump:'Zum Abschnitt springen',updated:'Aktualisiert: 23. Oktober 2026',question:'Fragen zu dieser Richtlinie?',questionDesc:'Unser Support erklärt Ihnen diese Angaben gerne.',help:'Brauchen Sie Hilfe?',helpDesc:'Wenden Sie sich direkt an das Tellyro-Team.',read:'Weiterlesen:',privacy:'Datenschutzerklärung',terms:'Nutzungsbedingungen',area:'Kundenbereich',eyebrowPrivacy:'DATENSCHUTZ & DATEN',eyebrowTerms:'ABONNEMENTS & SERVICE',privacyLead:'Ihre Privatsphäre.',privacyEm:'Einfach erklärt.',termsLead:'Einfache Bedingungen.',termsEm:'Klare Erwartungen.',privacySubtitle:'Welche Daten wir erheben, wofür wir sie nutzen und welche Rechte Sie bei Tellyro haben.',termsSubtitle:'Abonnements, Gerätebeschränkungen, Erstattungen und Verbraucherrechte verständlich erläutert.'},
- tr:{home:'Ana sayfa',back:'Web sitesine dön',on:'Bu sayfada',jump:'Bölüme git',updated:'Güncelleme: 23 Ekim 2026',question:'Bu politikayla ilgili sorunuz mu var?',questionDesc:'Destek ekibimiz bu bilgileri açıklayabilir.',help:'Yardıma mı ihtiyacınız var?',helpDesc:'Resmi Tellyro destek ekibiyle iletişime geçin.',read:'İncele:',privacy:'Gizlilik Politikası',terms:'Hizmet Koşulları',area:'Müşteri Alanı',eyebrowPrivacy:'GİZLİLİK VE VERİLER',eyebrowTerms:'ABONELİK VE HİZMET',privacyLead:'Gizliliğiniz.',privacyEm:'Açık ve anlaşılır.',termsLead:'Basit koşullar.',termsEm:'Net beklentiler.',privacySubtitle:'Hangi bilgileri topladığımızı, nasıl kullandığımızı ve haklarınızı öğrenin.',termsSubtitle:'Abonelik, cihaz sınırları, iadeler ve tüketici hakları hakkında bilgiler.'},
- fr:{home:'Accueil',back:'Retour au site',on:'Sur cette page',jump:'Aller à une section',updated:'Mis à jour le 23 octobre 2026',question:'Une question sur cette politique ?',questionDesc:'Notre équipe peut vous expliquer ces informations.',help:'Besoin d’aide ?',helpDesc:'Contactez directement l’équipe officielle Tellyro.',read:'Lire :',privacy:'Politique de confidentialité',terms:'Conditions d’utilisation',area:'Espace client',eyebrowPrivacy:'CONFIDENTIALITÉ & DONNÉES',eyebrowTerms:'ABONNEMENTS & SERVICE',privacyLead:'Vos données.',privacyEm:'En toute transparence.',termsLead:'Des conditions simples.',termsEm:'Des attentes claires.',privacySubtitle:'Les données recueillies, leurs utilisations et vos droits lorsque vous utilisez Tellyro.',termsSubtitle:'Abonnements, limites d’appareils, remboursements et droits des consommateurs, expliqués clairement.'},
- es:{home:'Inicio',back:'Volver al sitio',on:'En esta página',jump:'Ir a una sección',updated:'Actualizado: 23 de octubre de 2026',question:'¿Preguntas sobre esta política?',questionDesc:'Nuestro equipo puede explicarte estos detalles.',help:'¿Necesitas ayuda?',helpDesc:'Contacta directamente con el equipo oficial de Tellyro.',read:'Leer:',privacy:'Política de privacidad',terms:'Términos del servicio',area:'Área de clientes',eyebrowPrivacy:'PRIVACIDAD Y DATOS',eyebrowTerms:'SUSCRIPCIONES Y SERVICIO',privacyLead:'Tu privacidad.',privacyEm:'Explicada con claridad.',termsLead:'Condiciones sencillas.',termsEm:'Expectativas claras.',privacySubtitle:'Qué información recopilamos, por qué la usamos y cuáles son tus derechos en Tellyro.',termsSubtitle:'Suscripciones, límites de dispositivos, reembolsos y derechos del consumidor de forma clara.'},
- it:{home:'Home',back:'Torna al sito',on:'In questa pagina',jump:'Vai alla sezione',updated:'Aggiornato: 23 ottobre 2026',question:'Domande su questa informativa?',questionDesc:'Il supporto può aiutarti a capire questi dettagli.',help:'Serve aiuto?',helpDesc:'Contatta direttamente il team ufficiale Tellyro.',read:'Leggi:',privacy:'Informativa sulla privacy',terms:'Termini di servizio',area:'Area clienti',eyebrowPrivacy:'PRIVACY E DATI',eyebrowTerms:'ABBONAMENTI E SERVIZIO',privacyLead:'La tua privacy.',privacyEm:'Spiegata con chiarezza.',termsLead:'Termini semplici.',termsEm:'Aspettative chiare.',privacySubtitle:'Quali informazioni raccogliamo, perché le usiamo e quali diritti hai quando utilizzi Tellyro.',termsSubtitle:'Abbonamenti, limiti dei dispositivi, rimborsi e diritti dei consumatori spiegati chiaramente.'}
+ de:{home:'Startseite',back:'Zur Website',on:'Auf dieser Seite',jump:'Zum Abschnitt springen',updated:'Aktualisiert: 4. Dezember 2026',privacy:'Datenschutzerklärung',terms:'Nutzungsbedingungen',area:'Kundenbereich',eyebrowPrivacy:'DATENSCHUTZ & DATEN',eyebrowTerms:'ABONNEMENTS & SERVICE',privacyLead:'Ihre Privatsphäre.',privacyEm:'Einfach erklärt.',termsLead:'Einfache Bedingungen.',termsEm:'Klare Erwartungen.',privacySubtitle:'Welche Daten wir erheben, wofür wir sie nutzen und welche Wahl Sie haben, wenn Sie Tellyro besuchen, einen Test oder Tarif anfragen oder den Support kontaktieren.',termsSubtitle:'Abonnements, Gerätebeschränkungen, Erstattungen und Verbraucherrechte verständlich erläutert.'},
+ tr:{home:'Ana sayfa',back:'Web sitesine dön',on:'Bu sayfada',jump:'Bölüme git',updated:'Güncelleme: 4 Aralık 2026',privacy:'Gizlilik Politikası',terms:'Hizmet Koşulları',area:'Müşteri Alanı',eyebrowPrivacy:'GİZLİLİK VE VERİLER',eyebrowTerms:'ABONELİK VE HİZMET',privacyLead:'Gizliliğiniz.',privacyEm:'Açık ve anlaşılır.',termsLead:'Basit koşullar.',termsEm:'Net beklentiler.',privacySubtitle:'Tellyro’yu ziyaret ettiğinizde, deneme veya paket talep ettiğinizde ya da destekle görüştüğünüzde ne topladığımız, neden kullandığımız ve seçenekleriniz.',termsSubtitle:'Abonelik, cihaz sınırları, iadeler ve tüketici hakları hakkında bilgiler.'},
+ fr:{home:'Accueil',back:'Retour au site',on:'Sur cette page',jump:'Aller à une section',updated:'Mis à jour le 4 décembre 2026',privacy:'Politique de confidentialité',terms:'Conditions d’utilisation',area:'Espace client',eyebrowPrivacy:'CONFIDENTIALITÉ & DONNÉES',eyebrowTerms:'ABONNEMENTS & SERVICE',privacyLead:'Vos données.',privacyEm:'En toute transparence.',termsLead:'Des conditions simples.',termsEm:'Des attentes claires.',privacySubtitle:'Les données recueillies, leurs utilisations et vos choix lorsque vous visitez Tellyro, demandez un essai ou une offre, ou contactez l’assistance.',termsSubtitle:'Abonnements, limites d’appareils, remboursements et droits des consommateurs, expliqués clairement.'},
+ es:{home:'Inicio',back:'Volver al sitio',on:'En esta página',jump:'Ir a una sección',updated:'Actualizado: 4 de diciembre de 2026',privacy:'Política de privacidad',terms:'Términos del servicio',area:'Área de clientes',eyebrowPrivacy:'PRIVACIDAD Y DATOS',eyebrowTerms:'SUSCRIPCIONES Y SERVICIO',privacyLead:'Tu privacidad.',privacyEm:'Explicada con claridad.',termsLead:'Condiciones sencillas.',termsEm:'Expectativas claras.',privacySubtitle:'Qué recopilamos, para qué lo usamos y qué opciones tienes cuando visitas Tellyro, pides una prueba o un plan, o contactas con soporte.',termsSubtitle:'Suscripciones, límites de dispositivos, reembolsos y derechos del consumidor de forma clara.'},
+ it:{home:'Home',back:'Torna al sito',on:'In questa pagina',jump:'Vai alla sezione',updated:'Aggiornato: 4 dicembre 2026',privacy:'Informativa sulla privacy',terms:'Termini di servizio',area:'Area clienti',eyebrowPrivacy:'PRIVACY E DATI',eyebrowTerms:'ABBONAMENTI E SERVIZIO',privacyLead:'La tua privacy.',privacyEm:'Spiegata con chiarezza.',termsLead:'Termini semplici.',termsEm:'Aspettative chiare.',privacySubtitle:'Cosa raccogliamo, perché lo usiamo e quali scelte hai quando visiti Tellyro, richiedi una prova o un piano oppure contatti l’assistenza.',termsSubtitle:'Abbonamenti, limiti dei dispositivi, rimborsi e diritti dei consumatori spiegati chiaramente.'}
 };
-// Each localized section contains the section heading and a concise translation of its substance.
+// Contact card under the policy: [title, text, main button, second link]
+const cards={
+ de:{"alt":"Lieber WhatsApp? Schreiben Sie uns dort","privacy":["Ihre Daten, Ihr Anliegen","Die Schaltfläche öffnet unseren Support-Chat auf Telegram. Schreiben Sie, dass es um Ihre Daten geht.","Tellyro wegen meiner Daten kontaktieren","Nutzungsbedingungen lesen →"],"terms":["Rückerstattungen und Fragen","Die Schaltfläche öffnet unseren Support-Chat auf Telegram. Nennen Sie bei einem Rückerstattungsantrag die Angaben aus Abschnitt 05.","Rückerstattung beantragen oder fragen","Datenschutzerklärung lesen →"]},
+ tr:{"alt":"WhatsApp’ı mı tercih ediyorsunuz? Bize oradan yazın","privacy":["Verileriniz, talebiniz","Düğme Telegram destek sohbetimizi açar. Mesajınızın verilerinizle ilgili olduğunu belirtin.","Verilerim için Tellyro’ya ulaş","Hizmet Koşulları’nı oku →"],"terms":["İadeler ve sorular","Düğme Telegram destek sohbetimizi açar. İade talebinde 05. bölümdeki bilgileri ekleyin.","İade iste veya soru sor","Gizlilik Politikası’nı oku →"]},
+ fr:{"alt":"Vous préférez WhatsApp ? Écrivez-nous là-bas","privacy":["Vos données, votre demande","Le bouton ouvre notre assistance sur Telegram. Précisez que votre message concerne vos données.","Contacter Tellyro au sujet de mes données","Lire les conditions d’utilisation →"],"terms":["Remboursements et questions","Le bouton ouvre notre assistance sur Telegram. Pour un remboursement, joignez les informations de la section 05.","Demander un remboursement ou poser une question","Lire la politique de confidentialité →"]},
+ es:{"alt":"¿Prefieres WhatsApp? Escríbenos allí","privacy":["Tus datos, tu solicitud","El botón abre nuestro chat de soporte en Telegram. Indica que tu mensaje trata sobre tus datos.","Contactar con Tellyro sobre mis datos","Leer los términos del servicio →"],"terms":["Reembolsos y preguntas","El botón abre nuestro chat de soporte en Telegram. Para un reembolso, incluye los datos del apartado 05.","Pedir un reembolso o preguntar","Leer la política de privacidad →"]},
+ it:{"alt":"Preferisci WhatsApp? Scrivici lì","privacy":["I tuoi dati, la tua richiesta","Il pulsante apre la nostra chat di assistenza su Telegram. Specifica che il messaggio riguarda i tuoi dati.","Contatta Tellyro per i miei dati","Leggi i termini di servizio →"],"terms":["Rimborsi e domande","Il pulsante apre la nostra chat di assistenza su Telegram. Per un rimborso, includi i dati della sezione 05.","Chiedi un rimborso o fai una domanda","Leggi l’informativa sulla privacy →"]}
+};
+// Section = [heading, blocks]. A block is a paragraph or a list. Markup: **label** and [text](tg|wa|privacy|terms).
 const translations={
 de:{
  privacy:[
- ['Wer wir sind und Kontakt','Diese Erklärung beschreibt den Umgang mit personenbezogenen Daten auf der Tellyro-Website und durch unser Support-Team. Tellyro ist der Name dieses Dienstes. Datenschutzanfragen und Beschwerden können Sie über die offiziellen WhatsApp- oder Telegram-Kanäle stellen. Fragen Sie vor dem Kauf nach den rechtlichen Angaben des Anbieters, falls Sie diese benötigen.'],
- ['Welche Daten wir erheben','Bei Test- und Supportanfragen können Name, E-Mail-Adresse, Land, Gerätetyp, gewünschte Inhalte, Nachrichten und Angaben zu Abonnements verarbeitet werden. Hosting- und Sicherheitsdienste können technische Daten wie IP-Adresse, Browser, Seitenaufrufe und Sicherheitsereignisse erfassen. Im Testformular werden keine Kreditkartendaten abgefragt.'],
- ['Warum wir Daten verwenden','Wir nutzen Daten für Anfragen, Testzugänge, Abonnements, Aktivierungen, Verlängerungen und Support. Grundlage sind, soweit anwendbar, vorvertragliche Maßnahmen, Vertragserfüllung, berechtigte Interessen an Website-Sicherheit sowie rechtliche Pflichten. Optionale Werbung erfolgt nur auf einer zulässigen Grundlage und mit nötiger Einwilligung.'],
- ['Zahlungen und externe Kommunikation','Zahlungen werden über den Support vereinbart, nicht über den Checkout dieser Website. Externe Zahlungs- und Messenger-Dienste verarbeiten möglicherweise eigene Daten nach ihren Datenschutzregeln. Senden Sie keine vollständigen Kartennummern, Passwörter oder vertraulichen Zugangsdaten per Formular oder Chat.'],
- ['Dienstleister und Weitergabe','Für Hosting und Schutz nutzen wir unter anderem Cloudflare. Google Fonts kann Anfragen an Google auslösen. Optional können Formular- und Sicherheitsdienste eingesetzt werden. Bei WhatsApp oder Telegram verarbeitet auch die gewählte Plattform Ihre Kommunikation. Wir verkaufen keine personenbezogenen Daten an Werbetreibende.'],
- ['Cookies und lokaler Speicher','Die Spracheinstellung wird lokal im Browser gespeichert; Hinweise und Angebote können den Sitzungsspeicher nutzen. Sicherheitsanbieter können notwendige Cookies setzen. Werden optionale Analyse- oder Werbetechnologien ergänzt, informieren wir darüber und holen nötige Einwilligungen ein. Browserdaten können Sie in den Einstellungen löschen.'],
- ['Aufbewahrungsdauer','Anfragen und Supportdaten werden nur so lange aufbewahrt, wie dies zur Bearbeitung, Kontoverwaltung, Streitbeilegung oder wegen gesetzlicher Pflichten nötig ist. Für Finanz- oder Regulierungsnachweise können längere Fristen gelten. Fragen Sie den Support nach der Aufbewahrung Ihrer Daten.'],
- ['Internationale Verarbeitung und Sicherheit','Da wir internationale Kunden betreuen, können Dienstleister Daten außerhalb Ihres Landes verarbeiten. Soweit gesetzlich vorgeschrieben, sind angemessene Schutzmaßnahmen für Übermittlungen erforderlich. Wir bemühen uns um angemessene Sicherheit, können aber absolute Sicherheit nicht garantieren.'],
- ['Ihre Datenschutzrechte','Je nach Wohnsitz können Sie Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch verlangen oder Einwilligungen widerrufen. Kontaktieren Sie dazu den Support; eine Identitätsprüfung kann erforderlich sein. Beschwerden können Sie an die zuständige Datenschutzbehörde richten.'],
- ['Kinder und Änderungen','Abonnements richten sich an volljährige, vertragsfähige Personen. Wir fordern wissentlich keine Testanfragen von Kindern an. Bei Änderungen des Dienstes oder der Rechtslage können wir diese Erklärung aktualisieren und das oben angegebene Datum ändern.']
+  ["Welche Daten wir erheben",[
+   "Wir erheben, was wir für Tellyro brauchen:",
+   [
+    "**Kontodaten:** Name, E-Mail, Land, Angaben zu Test oder Tarif, Nachrichten, Zugangsdaten und Laufzeit.",
+    "**Zahlungsdaten:** Zahlungsstatus, Zahlungsart und Referenz. Diese Website erfasst keine Kartendaten.",
+    "**Nutzungsdaten:** aufgerufene Seiten, Sicherheitsereignisse, das Öffnen Ihres Konto-Links und welcher Ratgeber Sie zu uns geführt hat.",
+    "**Gerätedaten:** Gerätetyp, Browser, IP-Adresse und für die Einrichtung MAC-Adresse oder Geräteschlüssel."]]],
+  ["Wie wir Ihre Daten nutzen",[
+   [
+    "Um den Dienst bereitzustellen und zu pflegen",
+    "Um Tests, Abonnements und Verlängerungen einzurichten und zu verwalten",
+    "Um Konto-E-Mails und Erinnerungen zu senden",
+    "Um Kundensupport zu leisten",
+    "Um wegen Verlängerungen nachzufassen und Werbe-E-Mails und Angebote zu senden",
+    "Um den Dienst zu schützen und zu verbessern"],
+   "Rechtsgrundlagen sind Ihre Anfrage, unser Vertrag mit Ihnen, unser berechtigtes Interesse an einem sicheren Dienst und gesetzliche Pflichten."]],
+  ["Datensicherheit",[
+   "Wir schützen Ihre Daten mit verschlüsselten Verbindungen (HTTPS), verschlüsselt gespeicherten Passwörtern für Streaming-Konten und einer Anmeldung für unseren Verwaltungsbereich. Kein Online-Dienst ist vollkommen sicher."]],
+  ["Dienste von Drittanbietern",[
+   "Wir nutzen andere Unternehmen für Hosting und Sicherheit (Cloudflare), unsere Datenbank (Supabase, in Deutschland), E-Mail (Resend), Schriften (Google) und den Support-Chat (Telegram und WhatsApp). Sie haben eigene Datenschutzerklärungen und können Daten außerhalb Ihres Landes verarbeiten. Wir verkaufen Ihre Daten nicht an Werbetreibende."]],
+  ["Speicherdauer",[
+   "Wir speichern Ihre Daten, um den Dienst zu erbringen, wegen Verlängerungen nachzufassen und Werbe-E-Mails zu senden. Bitten Sie uns um Löschung, entfernen wir sie innerhalb von 30 Tagen aus unserer Datenbank, außer wenn wir sie aufgrund gesetzlicher Pflichten oder wegen eines Streitfalls behalten müssen."]],
+  ["Ihre Rechte",[
+   "Sie haben das Recht: Auskunft über Ihre Daten zu erhalten; ihre Berichtigung oder Löschung zu verlangen; Werbe-E-Mails abzubestellen; und eine Kopie Ihrer Daten zu erhalten. Sie können sich auch bei Ihrer Datenschutzbehörde beschweren."]],
+  ["Cookies",[
+   "Wir verwenden keine Werbe- oder Tracking-Cookies. Ihr Browser speichert Ihre Sprache und dass Sie unser Willkommensangebot gesehen haben. Cloudflare kann ein für die Sicherheit nötiges Cookie setzen."]],
+  ["Datenschutz für Kinder",[
+   "Unser Dienst ist für Erwachsene. Wir erheben nicht wissentlich personenbezogene Daten von Minderjährigen."]],
+  ["Änderungen dieser Erklärung",[
+   "Wir können diese Erklärung von Zeit zu Zeit aktualisieren. Änderungen erscheinen auf dieser Seite mit neuem Datum."]],
+  ["Kontakt",[
+   "Bei Fragen zum Datenschutz schreiben Sie unserem Support-Team auf [Telegram](tg) oder [WhatsApp](wa)."]]
  ],
  terms:[
- ['Über Tellyro und diese Bedingungen','Diese Bedingungen gelten für die Website, Testanfragen und über den Support vereinbarte Abonnements. Lesen Sie sie vor einer Zahlung. Tellyro ist der Dienstname. Beim Kauf oder bei der Kontonutzung gelten die zum Bestellzeitpunkt mitgeteilten Bedingungen, ohne zwingende Verbraucherrechte auszuschließen.'],
- ['Leistungen und Inhalte','Tellyro bietet Unterstützung bei Abonnements und Zugang zum beschriebenen Unterhaltungsdienst. Abonnements sind nur zur privaten Nutzung bestimmt; Rechte an Sendern, Filmen, Marken oder sonstigem Material werden nicht übertragen. Rechte Dritter bleiben bestehen. Inhalte, Qualität und Verfügbarkeit können technisch oder rechtlich variieren. Es dürfen nur rechtmäßig verfügbare Inhalte genutzt werden.'],
- ['Tarife, Preise und Zahlungen','Angezeigte Tarife nennen Laufzeit, Geräteanzahl und Gesamtpreise in US-Dollar. Lassen Sie Gesamtbetrag, Steuern, Gebühren, Zahlungsart und Aktivierung vom Support vor Zahlung bestätigen. Zahlungen werden per WhatsApp oder Telegram organisiert, nicht im Testformular. Eine Testanfrage ist kein Kauf. Der bezahlte Zeitraum beginnt mit der bestätigten Aktivierung.'],
- ['Testzugänge und Aktivierung','Testzugänge können zeitlich und funktional beschränkt sein. Ein Mitarbeiter muss Zugang und Aktivierung bestätigen. Das Ausfüllen des Formulars garantiert weder Freischaltung noch sofortige Lieferung. Für eine Testanfrage werden keine Zahlungsdaten benötigt.'],
- ['Konten und Gerätebeschränkungen','Ein einzelnes Konto erlaubt nur einen gleichzeitigen Stream. Für zwei oder drei gleichzeitige Geräte sind entsprechend mehrere Zugänge erforderlich. Teilen oder verkaufen Sie keine Logins, umgehen Sie keine Limits und verbreiten oder veröffentlichen Sie keine geschützten Inhalte ohne Erlaubnis. Vor dem Gerätewechsel schließen Sie die vorherige Wiedergabe.'],
- ['Geräte, Internet und Verfügbarkeit','Sie benötigen Internet und ein kompatibles Gerät. Klären Sie die Kompatibilität vor dem Kauf mit dem Support. Wartung, Netzprobleme und Änderungen von Drittanbietern können zu Unterbrechungen führen. Angaben zu Verfügbarkeit oder Inhaltsmengen garantieren keinen ununterbrochenen Dienst und keinen festen Katalog.'],
- ['Kündigung, Verlängerung und Ablauf','Das Abonnement endet mit der vereinbarten Laufzeit, sofern es nicht verlängert wird. Kontaktieren Sie den Support für Verlängerung, Änderung oder Kündigung. Automatische Verlängerungen müssen vor dem Kauf gesondert offengelegt und vereinbart werden. Die Einstellung der Nutzung begründet allein keinen Erstattungsanspruch.'],
- ['Rückerstattungen und gesetzliche Rechte','Nach unserer freiwilligen Regelung können Sie innerhalb der ersten drei (3) Tage nach Aktivierung über den Support eine Rückerstattung beantragen. Dies schränkt gesetzliche Widerrufs-, Gewährleistungs- und Verbraucherrechte nicht ein. In EU und UK können weitere Regeln für Fernabsatz und digitale Inhalte gelten. Ein Verzicht auf das Widerrufsrecht kann besondere ausdrückliche Zustimmung und Bestätigung erfordern; der bloße Besuch der Website ist kein solcher Verzicht.'],
- ['Verantwortliche Nutzung und Drittanbieter','Nutzen Sie Dienst und Website im Einklang mit geltendem Recht und Urheberrechten. Drittanbieter-Apps, Geräte, Zahlungs- und Messengerdienste haben eigene Bedingungen. Gesetzlich zwingende Verantwortlichkeiten bleiben unberührt.'],
- ['Änderungen, Kontakt und Streitfälle','Für künftige Bestellungen können Bedingungen geändert werden. Wesentliche Änderungen bestehender Verträge werden mitgeteilt, soweit vorgeschrieben. Ihre gesetzlichen Rechte bleiben bestehen. Bei Fragen oder Beschwerden kontaktieren Sie den offiziellen WhatsApp- oder Telegram-Support.']
+  ["Annahme der Bedingungen",[
+   "Diese Bedingungen gelten für tellyro.com, kostenlose Tests und Abonnements. Mit der Nutzung unseres Dienstes stimmen Sie ihnen zu. Wenn Sie nicht einverstanden sind, nutzen Sie ihn bitte nicht."]],
+  ["Beschreibung des Dienstes",[
+   "Tellyro bietet Streaming-Inhalte wie Live-TV, Filme und Serien sowie Hilfe bei der Einrichtung. Sie benötigen ein kompatibles Gerät, eine Player-App und eine stabile Internetverbindung."]],
+  ["Kostenloser Test und Ihr Konto",[
+   "Für einen kostenlosen Test sind keine Zahlungsdaten nötig; pro E-Mail-Adresse ist eine Anfrage möglich. Zur Aktivierung schreiben Sie unserem Team auf WhatsApp oder Telegram. Wir richten Ihr Konto ein und senden die Zugangsdaten per E-Mail oder im Chat. Eine Anfrage oder Bestätigungs-E-Mail allein ist noch keine Aktivierung.",
+   "Halten Sie Ihre Zugangsdaten geheim. Sie sind für Ihr Konto verantwortlich."]],
+  ["Abonnement und Zahlung",[
+   "Tarife laufen 1, 3, 6, 12 oder 24 Monate und gelten für 1, 2 oder 3 Geräte gleichzeitig. Die Preise sind Gesamtpreise in USD.",
+   "Zur Zahlung schreiben Sie uns auf [Telegram](tg) oder [WhatsApp](wa); diese Website nimmt keine Zahlungen an. Klären Sie vor der Zahlung den Gesamtpreis und mögliche Gebühren. Ihr Tarif beginnt, sobald wir die Zahlung bestätigt haben.",
+   "Er endet am Ablaufdatum, wenn Sie nicht verlängern. Die Website verlängert nie automatisch. Zum Kündigen oder Ändern wenden Sie sich an den Support. Wer den Dienst nicht mehr nutzt, hat nicht schon deshalb Anspruch auf eine Rückerstattung."]],
+  ["Rückerstattungen",[
+   "Sie können innerhalb der ersten drei Tage nach der Aktivierung eine Rückerstattung beantragen. Dieselben drei Tage gelten nach der Aktivierung einer Verlängerung. Jeder Antrag wird geprüft; eine Rückerstattung ist nicht garantiert. Spätere Rückerstattungen liegen in unserem Ermessen.",
+   "Schreiben Sie uns auf [Telegram](tg) oder [WhatsApp](wa) mit E-Mail-Adresse, Benutzername, Tarif, Zahlungsdatum, Zahlungsart und, falls vorhanden, Ihrer PR-Referenz. Senden Sie keine Kartennummern.",
+   "Ihre gesetzlichen Verbraucherrechte bleiben unberührt, einschließlich eines etwaigen Widerrufsrechts in der EU oder im Vereinigten Königreich."]],
+  ["Zulässige Nutzung",[
+   "Der Dienst ist nur für die private Nutzung bestimmt, mit einem Stream pro Konto zur gleichen Zeit. Teilen oder verkaufen Sie keine Zugangsdaten, umgehen Sie keine Limits oder Sicherheitsmaßnahmen, verbreiten oder zeichnen Sie Inhalte nicht ohne Erlaubnis auf und nutzen Sie den Dienst nicht rechtswidrig."]],
+  ["Hinweis zu Inhalten",[
+   "Sie erwerben kein Eigentum an Sendern, Sendungen, Filmen oder Marken. Sender, Titel und Qualität können je nach Region variieren oder sich ändern. Sehen Sie nur Inhalte, die an Ihrem Wohnort rechtmäßig verfügbar sind."]],
+  ["Verfügbarkeit des Dienstes",[
+   "Wir bemühen uns um einen zuverlässigen Dienst, versprechen aber keinen unterbrechungsfreien Zugang. Wartung, Netzprobleme und Änderungen bei Anbietern können ihn unterbrechen. Angaben zur Anzahl von Sendern und Titeln sind nicht garantiert."]],
+  ["Haftungsbeschränkung",[
+   "Soweit gesetzlich zulässig, haften wir nicht für indirekte Schäden aus der Nutzung oder Nichtverfügbarkeit des Dienstes und nicht für Apps, Geräte und Plattformen Dritter. Rechte und Haftung, die gesetzlich nicht eingeschränkt werden dürfen, bleiben unberührt."]],
+  ["Änderungen und Kontakt",[
+   "Wir können diese Bedingungen für künftige Bestellungen ändern. Soweit gesetzlich vorgeschrieben, informieren wir Sie über wichtige Änderungen an einem laufenden Tarif. Bei Fragen oder Beschwerden schreiben Sie uns auf [Telegram](tg) oder [WhatsApp](wa)."]]
  ]},
 tr:{
  privacy:[
- ['Biz kimiz, bize nasıl ulaşabilirsiniz?','Bu politika Tellyro web sitesinin ve destek ekibinin kişisel bilgilerinizi nasıl işlediğini açıklar. Tellyro hizmetin adıdır. Gizlilik soruları, veri talepleri ve şikâyetler için resmi WhatsApp veya Telegram kanallarımızı kullanın. Gerekirse satın almadan önce hizmet sağlayıcının resmi tüzel kişilik bilgilerini isteyin.'],
- ['Hangi bilgileri topluyoruz?','Deneme ve destek taleplerinde ad, e-posta, ülke, cihaz, kanal tercihleri, mesajlar ve abonelik bilgilerini alabiliriz. Barındırma ve güvenlik sağlayıcıları IP adresi, tarayıcı, sayfa talepleri ve güvenlik kayıtları gibi teknik bilgileri işleyebilir. Deneme formunda kart bilgisi istenmez.'],
- ['Bilgileri neden kullanıyoruz?','Bilgileri talepleri yanıtlamak, deneme ve abonelikleri düzenlemek, aktivasyon, yenileme ve destek sağlamak için kullanırız. Uygun olduğu yerde hukuki dayanaklar sözleşme öncesi işlemler, sözleşme, meşru güvenlik menfaatleri ve yasal yükümlülüklerdir. İsteğe bağlı pazarlamada gerekli yasal onay alınır.'],
- ['Ödemeler ve üçüncü taraf görüşmeleri','Ödemeler sitede değil destek görüşmelerinde düzenlenir. Seçtiğiniz ödeme veya mesajlaşma hizmeti kendi gizlilik kurallarına göre veri işleyebilir. Tam kart numaralarınızı, şifrelerinizi veya hassas bilgilerinizi form ya da sohbet üzerinden paylaşmayın.'],
- ['Hizmet sağlayıcıları ve veri paylaşımı','Siteyi korumak ve sunmak için Cloudflare gibi altyapı sağlayıcıları kullanabiliriz. Google Fonts Google’a istek gönderebilir; yapılandırılırsa form ve güvenlik araçları kullanılabilir. WhatsApp veya Telegram görüşmeleri seçilen platform üzerinden işlenir. Kişisel verilerinizi reklam verenlere satmayız.'],
- ['Çerezler ve yerel depolama','Dil seçiminiz tarayıcıda yerel olarak saklanır; bazı teklifler oturum depolaması kullanır. Güvenlik hizmetleri gerekli çerezleri ayarlayabilir. İleride isteğe bağlı analiz veya reklam araçları eklenirse bildirim ve gerektiğinde izin sağlarız. Verileri tarayıcı ayarlarından temizleyebilirsiniz.'],
- ['Verileri ne kadar süre saklarız?','Talep ve destek kayıtlarını yalnızca yanıt verme, abonelik yönetimi, anlaşmazlıkların çözümü ve yasal yükümlülükler için gereken süre boyunca saklarız. Mali kayıtlarda daha uzun yasal süreler olabilir. Kendi kayıtlarınız hakkında destekten bilgi alabilirsiniz.'],
- ['Uluslararası veri işleme ve güvenlik','Farklı ülkelerdeki kullanıcılar nedeniyle bilgiler yabancı ülkelerdeki sağlayıcılarca işlenebilir. Yasanın gerektirdiği uluslararası aktarım önlemleri uygulanmalıdır. Makul güvenlik tedbirleri almaya çalışsak da internette mutlak güvenlik garanti edilemez.'],
- ['Gizlilik haklarınız','Bulunduğunuz yere göre verilere erişme, düzeltme, silme, işlemeyi kısıtlama, taşıma, itiraz ve rızayı geri çekme haklarınız olabilir. Destekle iletişime geçin; kimlik doğrulaması gerekebilir. Yetkili veri koruma kurumuna şikâyette bulunabilirsiniz.'],
- ['Çocuklar ve güncellemeler','Abonelikler sözleşme yapabilecek yetişkinler içindir. Çocuklardan bilerek deneme talebi istemiyoruz. Hizmet veya yasalar değişirse politikayı güncelleyip üstteki tarihi değiştiririz.']
+  ["Topladığımız Bilgiler",[
+   "Tellyro’yu sunmak için gerekenleri topluyoruz:",
+   [
+    "**Hesap Bilgileri:** ad, e-posta, ülke, deneme veya paket tercihleri, mesajlar, giriş bilgileri ve paket tarihleri.",
+    "**Ödeme Verileri:** ödeme durumu, yöntemi ve referansı. Bu web sitesi kart bilgisi toplamaz.",
+    "**Kullanım Verileri:** istenen sayfalar, güvenlik olayları, hesap bağlantınızın açılması ve sizi hangi rehberin yönlendirdiği.",
+    "**Cihaz Bilgileri:** cihaz türü, tarayıcı, IP adresi ve kurulum için MAC adresi veya cihaz anahtarı."]]],
+  ["Bilgilerinizi Nasıl Kullanıyoruz",[
+   [
+    "Hizmeti sunmak ve sürdürmek için",
+    "Denemeleri, abonelikleri ve yenilemeleri kurmak ve yönetmek için",
+    "Hesap e-postaları ve hatırlatmalar göndermek için",
+    "Müşteri desteği vermek için",
+    "Yenilemeler için iletişime geçmek, pazarlama e-postaları ve teklifler göndermek için",
+    "Hizmeti güvende tutmak ve geliştirmek için"],
+   "Hukuki dayanaklarımız talebiniz, sizinle olan anlaşmamız, güvenli bir hizmetteki meşru menfaatimiz ve yasal yükümlülüklerimizdir."]],
+  ["Veri Güvenliği",[
+   "Verilerinizi şifreli bağlantılar (HTTPS), şifrelenmiş olarak saklanan yayın hesabı parolaları ve yönetim alanımız için oturum açma ile koruyoruz. Hiçbir çevrim içi hizmet tamamen güvenli değildir."]],
+  ["Üçüncü Taraf Hizmetleri",[
+   "Barındırma ve güvenlik (Cloudflare), veritabanı (Supabase, Almanya’da), e-posta (Resend), yazı tipleri (Google) ve destek sohbeti (Telegram ve WhatsApp) için başka şirketlerden yararlanıyoruz. Bunların kendi gizlilik politikaları vardır ve verileri ülkeniz dışında işleyebilirler. Verilerinizi reklam verenlere satmıyoruz."]],
+  ["Verilerin Saklanması",[
+   "Verilerinizi hizmeti sunmak, yenilemeler için iletişime geçmek ve pazarlama e-postaları göndermek için saklarız. Silmemizi isterseniz, yasa gereği veya bir uyuşmazlık nedeniyle saklamamız gerekmedikçe 30 gün içinde veritabanımızdan kaldırırız."]],
+  ["Haklarınız",[
+   "Şu haklara sahipsiniz: kişisel verilerinize erişmek; düzeltilmesini veya silinmesini istemek; pazarlama e-postalarından çıkmak; ve verilerinizin bir kopyasını almak. Veri koruma kurumunuza şikâyette de bulunabilirsiniz."]],
+  ["Çerezler",[
+   "Reklam veya izleme çerezi kullanmıyoruz. Tarayıcınız dil tercihinizi ve karşılama teklifimizi gördüğünüzü saklar. Cloudflare güvenlik için gerekli bir çerez ayarlayabilir."]],
+  ["Çocukların Gizliliği",[
+   "Hizmetimiz yetişkinler içindir. Reşit olmayanlardan bilerek kişisel veri toplamayız."]],
+  ["Bu Politikadaki Değişiklikler",[
+   "Bu politikayı zaman zaman güncelleyebiliriz. Değişiklikler bu sayfada yeni bir tarihle yayımlanır."]],
+  ["Bize Ulaşın",[
+   "Gizlilikle ilgili sorularınız için destek ekibimize [Telegram](tg) veya [WhatsApp](wa) üzerinden yazın."]]
  ],
  terms:[
- ['Tellyro ve bu koşullar','Bu koşullar web sitesi, deneme talepleri ve destek aracılığıyla satın alınan abonelikler için geçerlidir. Ödemeden önce okuyun. Tellyro hizmetin adıdır. Satın alma sırasında bildirilen koşullar, vazgeçilemeyen tüketici haklarınızı ortadan kaldırmadan uygulanır.'],
- ['Hizmet ve içerikler','Tellyro abonelik desteği ve seçtiğiniz pakette açıklanan eğlence hizmetine erişim sağlar. Abonelik yalnızca kişisel kullanım içindir; kanal, film, marka veya fikri mülkiyet sahipliği vermez. Üçüncü taraf hakları korunur. Kanal, kalite ve içerik kullanılabilirliği teknik veya yasal nedenlerle değişebilir. Yalnızca yasal olarak erişilebilen içerikleri kullanın.'],
- ['Paketler, fiyatlar ve ödemeler','Sitedeki planlar süre, cihaz sayısı ve ABD doları cinsinden toplam fiyat gösterir. Ödeme öncesinde son tutarı, vergileri, ücretleri, yöntemi ve aktivasyon zamanını destekle teyit edin. Ödemeler WhatsApp veya Telegram görüşmelerinde düzenlenir; deneme formu ödeme almaz. Deneme başvurusu ücretli abonelik değildir. Ücretli süre onaylanan aktivasyonda başlar.'],
- ['Ücretsiz denemeler ve aktivasyon','Denemelerin süresi veya özellikleri sınırlı olabilir. Erişim destek ekibi tarafından onaylanmalıdır; formu göndermek anında aktivasyonu veya hizmet sunumunu garanti etmez. Deneme istemek için ödeme bilgisi gerekmez.'],
- ['Hesaplar ve cihaz sınırları','Bir hesap aynı anda yalnızca bir yayın açabilir. İki veya üç cihaz için uygun sayıda hesap ya da bağlantı gerekir. Giriş bilgilerini paylaşmayın veya satmayın; bağlantı sınırlarını aşmayın, korunan yayınları izinsiz çoğaltmayın veya yasa dışı kullanmayın. Cihaz değiştirirken önce eski cihazdaki oynatmayı kapatın.'],
- ['Cihazlar, internet ve erişilebilirlik','Uygun internet bağlantısı ve uyumlu cihazdan siz sorumlusunuz. Satın almadan önce destekten uyumluluk doğrulaması isteyin. Bakım, ağ sorunları ve sağlayıcı değişiklikleri kesintiye yol açabilir. Performans veya içerik sayıları kesintisiz hizmet ya da sabit katalog garantisi değildir.'],
- ['İptal, yenileme ve bitiş','Abonelik yenilenmedikçe kararlaştırılan sürede sona erer. Yenileme, değişiklik veya iptal için destekle iletişime geçin. Otomatik yenileme olacaksa ödeme öncesinde ayrıca açıklanmalı ve kabul edilmelidir. Kullanmayı bırakmak tek başına geri ödeme hakkı doğurmaz.'],
- ['İadeler ve yasal tüketici hakları','Gönüllü politikamıza göre aktivasyondan sonraki ilk üç (3) gün içinde destek üzerinden iade isteyebilirsiniz. Bu süre, yasayla tanınan cayma, ayıplı hizmet veya diğer tüketici haklarını sınırlamaz. AB ve Birleşik Krallık’ta mesafeli satış ve dijital içerik kuralları ek haklar sağlayabilir. Cayma hakkından vazgeçme belirli açık onayları gerektirebilir; web sitesini kullanmak tek başına feragat değildir.'],
- ['Sorumlu kullanım ve üçüncü taraflar','Siteyi ve hizmeti geçerli kanunlara ve fikri mülkiyet haklarına uygun kullanın. Uygulama, cihaz, ödeme ve mesajlaşma sağlayıcılarının kendi koşulları vardır. Kanunun zorunlu tuttuğu yükümlülükler saklıdır.'],
- ['Değişiklikler, sorular ve uyuşmazlıklar','Gelecekteki siparişler için koşulları güncelleyebiliriz. Mevcut aboneliklere ilişkin önemli değişiklikler gerektiğinde bildirilir ve yasal haklar kaldırılmaz. Sorular ve şikâyetler için resmi WhatsApp veya Telegram destek kanallarımızı kullanın.']
+  ["Koşulların Kabulü",[
+   "Bu koşullar tellyro.com, ücretsiz denemeler ve abonelikler için geçerlidir. Hizmetimizi kullanarak bunları kabul edersiniz. Kabul etmiyorsanız lütfen hizmeti kullanmayın."]],
+  ["Hizmetin Tanımı",[
+   "Tellyro canlı TV, film ve dizi gibi yayın içerikleri ile kurulum yardımı sunar. Uyumlu bir cihaz, bir oynatıcı uygulama ve istikrarlı bir internet bağlantısı gerekir."]],
+  ["Ücretsiz Deneme ve Hesabınız",[
+   "Ücretsiz deneme için ödeme bilgisi gerekmez; her e-posta adresiyle bir talep yapılabilir. Etkinleştirmek için ekibimize WhatsApp veya Telegram’dan yazın. Hesabınızı oluşturur, giriş bilgilerinizi e-postayla veya sohbette göndeririz. Talep ya da onay e-postası tek başına etkinleştirme değildir.",
+   "Giriş bilgilerinizi gizli tutun. Hesabınızdan siz sorumlusunuz."]],
+  ["Abonelik ve Ödeme",[
+   "Paketler 1, 3, 6, 12 veya 24 ay sürer ve aynı anda 1, 2 veya 3 cihaz içindir. Fiyatlar tüm dönem için USD cinsindendir.",
+   "Ödeme için bize [Telegram](tg) veya [WhatsApp](wa) üzerinden yazın; bu web sitesi ödeme almaz. Ödemeden önce toplam fiyatı ve olası ücretleri teyit edin. Paketiniz ödemenizi onayladığımızda başlar.",
+   "Yenilemezseniz bitiş tarihinde sona erer. Web sitesi hiçbir zaman otomatik yenilemez. İptal veya değişiklik için destekle iletişime geçin. Kullanmayı bırakmak tek başına iade hakkı vermez."]],
+  ["İadeler",[
+   "Etkinleştirmeden sonraki ilk üç gün içinde iade isteyebilirsiniz. Aynı üç günlük süre, yenileme etkinleştirildikten sonra da geçerlidir. Her talep incelenir; iade garanti edilmez. Sonraki iadeler bizim takdirimizdedir.",
+   "Bize [Telegram](tg) veya [WhatsApp](wa) üzerinden e-posta adresiniz, kullanıcı adınız, paket, ödeme tarihi ve yöntemi ile varsa PR- referansınızla yazın. Kart numarası göndermeyin.",
+   "Bu, AB veya Birleşik Krallık’taki olası cayma hakkı dahil yasal tüketici haklarınızı sınırlamaz."]],
+  ["Kabul Edilebilir Kullanım",[
+   "Hizmet yalnızca kişisel izleme içindir; her hesapta aynı anda tek yayın izlenebilir. Giriş bilgilerini paylaşmayın veya satmayın, sınırları ya da güvenliği aşmayın, içeriği izinsiz dağıtmayın veya kaydetmeyin, hizmeti yasa dışı amaçla kullanmayın."]],
+  ["İçerik Uyarısı",[
+   "Hiçbir kanal, program, film veya marka üzerinde mülkiyet kazanmazsınız. Kanallar, içerikler ve kalite bölgeye göre farklılık gösterebilir veya değişebilir. Yalnızca bulunduğunuz yerde yasal olarak sunulan içerikleri izleyin."]],
+  ["Hizmetin Kullanılabilirliği",[
+   "Hizmeti güvenilir tutmaya çalışırız ancak kesintisiz erişim sözü vermeyiz. Bakım, ağ sorunları ve sağlayıcı değişiklikleri kesintiye yol açabilir. Kanal ve içerik sayıları garanti edilmez."]],
+  ["Sorumluluğun Sınırlandırılması",[
+   "Yasanın izin verdiği ölçüde, hizmetin kullanılmasından veya kullanılamamasından doğan dolaylı zararlardan ve üçüncü taraf uygulama, cihaz ve platformlardan sorumlu değiliz. Yasal olarak sınırlandırılamayan haklar ve sorumluluklar etkilenmez."]],
+  ["Değişiklikler ve İletişim",[
+   "Bu koşulları gelecekteki siparişler için güncelleyebiliriz. Mevcut paketinizdeki önemli değişiklikleri yasanın gerektirdiği durumlarda size bildiririz. Soru veya şikâyetleriniz için bize [Telegram](tg) veya [WhatsApp](wa) üzerinden yazın."]]
  ]},
 fr:{
  privacy:[
- ['Qui sommes-nous et comment nous contacter ?','Cette politique explique le traitement des données personnelles sur le site Tellyro et par son assistance. Tellyro est le nom du service. Pour toute question, demande d’accès ou réclamation, utilisez les liens officiels WhatsApp ou Telegram. Vous pouvez demander les informations légales de l’exploitant avant tout achat.'],
- ['Données collectées','Lors d’une demande d’essai ou d’assistance, nous pouvons recevoir nom, adresse e-mail, pays, appareil, préférences, message et données liées à l’abonnement. Les prestataires d’hébergement et de sécurité peuvent traiter l’adresse IP, le navigateur, les demandes de pages et les événements de sécurité. Le formulaire d’essai ne demande pas de numéro de carte bancaire.'],
- ['Pourquoi nous utilisons ces données','Nous répondons aux demandes, organisons essais et abonnements, activations, renouvellements et assistance. Selon le contexte, les bases juridiques peuvent être les mesures précontractuelles, l’exécution du contrat, les intérêts légitimes de sécurité et les obligations légales. Les communications marketing facultatives exigent une base légale et, si nécessaire, votre accord.'],
- ['Paiements et échanges avec des tiers','Les paiements sont organisés par notre assistance, pas par un paiement intégré au site. Les prestataires de paiement et messageries choisis appliquent leurs propres politiques. Ne communiquez pas de numéros de carte complets, mots de passe ou identifiants sensibles dans le formulaire ou les discussions.'],
- ['Prestataires et partage','Nous pouvons faire appel à Cloudflare pour l’hébergement et la sécurité. Google Fonts peut transmettre des requêtes à Google. Des outils de formulaire et de vérification peuvent être utilisés lorsqu’ils sont configurés. WhatsApp ou Telegram traite aussi les messages que vous envoyez sur sa plateforme. Nous ne vendons pas vos données personnelles à des annonceurs.'],
- ['Cookies et stockage local','Le navigateur mémorise la langue choisie en stockage local ; certaines annonces utilisent le stockage de session. Les services de sécurité peuvent déposer des cookies nécessaires. En cas d’ajout de fonctions d’analyse ou publicitaires facultatives, nous mettrons l’avis à jour et demanderons l’accord requis. Vous pouvez effacer les données dans votre navigateur.'],
- ['Durée de conservation','Nous conservons les demandes et échanges le temps raisonnablement nécessaire au service, au suivi des abonnements, aux litiges et aux obligations légales. Certaines pièces financières peuvent être conservées plus longtemps. L’assistance peut vous renseigner sur la conservation de vos propres informations.'],
- ['Traitement international et sécurité','Nos clients et prestataires sont répartis dans plusieurs pays ; les données peuvent donc être traitées hors de votre pays. Des garanties de transfert appropriées doivent être mises en place lorsque la loi l’exige. Nous cherchons à assurer une sécurité raisonnable sans pouvoir garantir une sécurité absolue.'],
- ['Vos droits','Selon votre pays, vous pouvez demander l’accès, la rectification, l’effacement, la limitation, la portabilité, vous opposer à certains traitements ou retirer votre consentement. Contactez l’assistance ; une vérification d’identité peut être nécessaire. Vous pouvez saisir l’autorité de protection des données compétente.'],
- ['Mineurs et modifications','Les abonnements s’adressent aux adultes capables de contracter. Nous ne sollicitons pas sciemment de demandes d’essai de mineurs. En cas de changement du service ou des règles, cette politique peut être mise à jour avec une nouvelle date.']
+  ["Les informations que nous recueillons",[
+   "Nous recueillons ce qu’il nous faut pour fournir Tellyro :",
+   [
+    "**Informations de compte :** nom, e-mail, pays, choix d’essai ou d’offre, messages, identifiants et dates de l’offre.",
+    "**Données de paiement :** statut, mode et référence du paiement. Ce site ne recueille aucune donnée de carte.",
+    "**Données d’utilisation :** pages demandées, événements de sécurité, ouverture du lien de votre compte et le guide qui vous a amené.",
+    "**Informations sur l’appareil :** type d’appareil, navigateur, adresse IP et, pour l’installation, adresse MAC ou clé de l’appareil."]]],
+  ["Comment nous utilisons vos informations",[
+   [
+    "Pour fournir et maintenir le service",
+    "Pour mettre en place et gérer les essais, abonnements et renouvellements",
+    "Pour envoyer les e-mails liés au compte et des rappels",
+    "Pour assurer l’assistance",
+    "Pour vous relancer au sujet des renouvellements et envoyer des e-mails promotionnels et des offres",
+    "Pour sécuriser et améliorer le service"],
+   "Nos bases juridiques sont votre demande, notre contrat avec vous, notre intérêt légitime à un service sûr et nos obligations légales."]],
+  ["Sécurité des données",[
+   "Nous protégeons vos données par des connexions chiffrées (HTTPS), le stockage chiffré des mots de passe des comptes de streaming et une connexion obligatoire à notre espace d’administration. Aucun service en ligne n’est totalement sûr."]],
+  ["Services tiers",[
+   "Nous faisons appel à d’autres entreprises pour l’hébergement et la sécurité (Cloudflare), notre base de données (Supabase, en Allemagne), l’e-mail (Resend), les polices (Google) et l’assistance par messagerie (Telegram et WhatsApp). Elles ont leurs propres politiques de confidentialité et peuvent traiter des données hors de votre pays. Nous ne vendons pas vos données à des annonceurs."]],
+  ["Conservation des données",[
+   "Nous conservons vos données pour fournir le service, vous relancer au sujet des renouvellements et envoyer des e-mails promotionnels. Si vous nous demandez de les supprimer, nous les retirons de notre base de données sous 30 jours, sauf si la loi ou un litige nous oblige à les garder."]],
+  ["Vos droits",[
+   "Vous avez le droit : d’accéder à vos données personnelles ; d’en demander la correction ou la suppression ; de refuser les e-mails promotionnels ; et d’en recevoir une copie. Vous pouvez aussi saisir votre autorité de protection des données."]],
+  ["Cookies",[
+   "Nous n’utilisons aucun cookie publicitaire ou de suivi. Votre navigateur retient votre langue et le fait que vous avez vu notre offre de bienvenue. Cloudflare peut déposer un cookie nécessaire à la sécurité."]],
+  ["Protection des enfants",[
+   "Notre service est destiné aux adultes. Nous ne recueillons pas sciemment de données personnelles auprès de mineurs."]],
+  ["Modifications de cette politique",[
+   "Nous pouvons mettre à jour cette politique de temps à autre. Les changements apparaissent sur cette page avec une nouvelle date."]],
+  ["Nous contacter",[
+   "Pour toute question sur vos données, écrivez à notre assistance sur [Telegram](tg) ou [WhatsApp](wa)."]]
  ],
  terms:[
- ['À propos de Tellyro et de ces conditions','Ces conditions régissent le site, les demandes d’essai et les abonnements organisés avec l’assistance. Lisez-les avant tout paiement. Tellyro est le nom du service. Les conditions communiquées lors de la commande s’appliquent sans écarter vos droits impératifs de consommateur.'],
- ['Service et contenus','Tellyro accompagne les abonnements et l’accès au service de divertissement décrit dans l’offre choisie. L’abonnement est réservé à un usage personnel et ne transfère aucun droit de propriété sur les chaînes, films, marques ou œuvres de tiers. Les contenus, la qualité et la disponibilité peuvent changer pour des raisons techniques ou juridiques. Seuls les contenus légalement accessibles peuvent être utilisés.'],
- ['Offres, prix et paiements','Les offres affichent une durée, un nombre d’appareils et un prix total en dollars américains. Avant de payer, confirmez avec l’assistance le montant, les taxes, les frais éventuels, le moyen de paiement et l’activation. Les paiements passent par WhatsApp ou Telegram, pas par le formulaire d’essai. Une demande d’essai n’est pas une commande payante ; la durée payée commence à l’activation confirmée.'],
- ['Essais gratuits et activation','La durée et les fonctions d’un essai peuvent être limitées. Notre équipe doit confirmer et créer l’accès. L’envoi du formulaire ne garantit ni activation ni livraison immédiate. Aucune donnée de paiement n’est requise pour demander un essai.'],
- ['Comptes et limites d’appareils','Chaque compte autorise un seul flux simultané. Deux ou trois appareils simultanés nécessitent un nombre correspondant de comptes ou connexions. Ne partagez ni ne revendez vos identifiants ; ne contournez pas les limites et ne redistribuez pas les contenus protégés sans autorisation. Fermez la lecture sur l’ancien appareil avant d’en changer.'],
- ['Appareils, connexion et disponibilité','Vous devez disposer d’une connexion suffisante et d’un appareil compatible. Vérifiez la compatibilité avec l’assistance avant l’achat. Maintenance, réseau et changements de fournisseurs peuvent provoquer des interruptions. Les chiffres de contenu ou de performance ne garantissent ni un catalogue fixe ni un accès ininterrompu.'],
- ['Résiliation, renouvellement et expiration','L’abonnement prend fin à la date convenue sauf renouvellement. Contactez l’assistance pour renouveler, modifier ou résilier. Tout renouvellement automatique doit être indiqué et accepté séparément avant paiement. Cesser d’utiliser le service ne donne pas automatiquement droit à un remboursement.'],
- ['Remboursements et droits légaux','Notre politique commerciale vous permet de demander un remboursement auprès de l’assistance pendant les trois (3) premiers jours après activation. Cela ne limite pas les droits obligatoires de rétractation, de conformité et de remboursement. Dans l’UE et au Royaume-Uni, des règles supplémentaires peuvent s’appliquer aux services numériques. La perte du droit de rétractation peut nécessiter un consentement et une reconnaissance explicites ; utiliser ce site ne vaut pas renonciation.'],
- ['Usage responsable et tiers','Utilisez le service conformément à la loi et aux droits de propriété intellectuelle. Les applications, appareils, services de paiement et messageries tiers disposent de leurs propres conditions. Les responsabilités impératives prévues par la loi restent applicables.'],
- ['Modifications, questions et litiges','Les conditions peuvent évoluer pour les futures commandes. Les modifications importantes d’un abonnement en cours sont communiquées lorsque la loi l’impose, sans supprimer vos droits. Pour toute question ou réclamation, contactez l’assistance officielle WhatsApp ou Telegram.']
+  ["Acceptation des conditions",[
+   "Ces conditions s’appliquent à tellyro.com, aux essais gratuits et aux abonnements. En utilisant notre service, vous les acceptez. Si vous n’êtes pas d’accord, ne l’utilisez pas."]],
+  ["Description du service",[
+   "Tellyro propose des contenus en streaming, comme la télévision en direct, des films et des séries, ainsi qu’une aide à l’installation. Il vous faut un appareil compatible, une application de lecture et une connexion Internet stable."]],
+  ["Essai gratuit et votre compte",[
+   "L’essai gratuit ne demande aucune donnée de paiement ; une seule demande est possible par adresse e-mail. Pour l’activer, écrivez à notre équipe sur WhatsApp ou Telegram. Nous créons votre compte et envoyons vos identifiants par e-mail ou dans la discussion. La demande ou l’e-mail de confirmation ne vaut pas activation.",
+   "Gardez vos identifiants secrets. Vous êtes responsable de votre compte."]],
+  ["Abonnement et paiement",[
+   "Les offres durent 1, 3, 6, 12 ou 24 mois, pour 1, 2 ou 3 appareils à la fois. Les prix sont en USD pour toute la période.",
+   "Pour payer, écrivez-nous sur [Telegram](tg) ou [WhatsApp](wa) ; ce site n’encaisse aucun paiement. Avant de payer, confirmez le prix total et les éventuels frais. Votre offre commence dès que nous avons confirmé votre paiement.",
+   "Elle prend fin à son échéance si vous ne la renouvelez pas. Le site ne renouvelle jamais automatiquement. Pour résilier ou modifier une offre, contactez l’assistance. Cesser d’utiliser le service ne donne pas à lui seul droit à un remboursement."]],
+  ["Remboursements",[
+   "Vous pouvez demander un remboursement dans les trois premiers jours suivant l’activation. Les mêmes trois jours s’appliquent après l’activation d’un renouvellement. Chaque demande est examinée ; le remboursement n’est pas garanti. Un remboursement ultérieur reste à notre discrétion.",
+   "Écrivez-nous sur [Telegram](tg) ou [WhatsApp](wa) avec votre adresse e-mail, votre nom d’utilisateur, l’offre, la date et le mode de paiement et, le cas échéant, votre référence PR-. N’envoyez aucun numéro de carte.",
+   "Cela ne limite pas vos droits légaux de consommateur, y compris un éventuel droit de rétractation dans l’UE ou au Royaume-Uni."]],
+  ["Utilisation autorisée",[
+   "Le service est réservé à un usage personnel, avec un seul flux à la fois par compte. Ne partagez ni ne revendez vos identifiants, ne contournez pas les limites ou la sécurité, ne diffusez ni n’enregistrez de contenus sans autorisation et n’utilisez pas le service de façon illégale."]],
+  ["Avertissement sur les contenus",[
+   "Vous n’acquérez aucun droit de propriété sur une chaîne, un programme, un film ou une marque. Les chaînes, les titres et la qualité peuvent varier selon la région ou évoluer. Ne regardez que des contenus légalement disponibles là où vous vivez."]],
+  ["Disponibilité du service",[
+   "Nous cherchons à offrir un service fiable, sans promettre un accès ininterrompu. La maintenance, le réseau et les changements chez les prestataires peuvent l’interrompre. Le nombre de chaînes et de titres n’est pas garanti."]],
+  ["Limitation de responsabilité",[
+   "Dans les limites permises par la loi, nous ne répondons pas des dommages indirects liés à l’utilisation ou à l’indisponibilité du service, ni des applications, appareils et plateformes de tiers. Les droits et responsabilités qui ne peuvent être légalement limités restent intacts."]],
+  ["Modifications et contact",[
+   "Nous pouvons modifier ces conditions pour les commandes futures. Lorsque la loi l’exige, nous vous informerons des changements importants d’une offre en cours. Pour une question ou une réclamation, écrivez-nous sur [Telegram](tg) ou [WhatsApp](wa)."]]
  ]},
 es:{
  privacy:[
- ['Quiénes somos y cómo contactar','Esta política explica cómo el sitio y el equipo de Tellyro tratan los datos personales. Tellyro es el nombre del servicio. Para consultas de privacidad, acceso a datos o reclamaciones, utiliza los enlaces oficiales de WhatsApp o Telegram. Puedes solicitar los datos legales del proveedor antes de comprar.'],
- ['Información que recopilamos','Al pedir una prueba o contactar con soporte, podemos recibir tu nombre, correo, país, dispositivo, preferencias, mensajes e información de suscripción. Los proveedores de alojamiento y seguridad pueden procesar la IP, el navegador, las solicitudes de páginas y los eventos de seguridad. El formulario de prueba no pide tarjetas bancarias.'],
- ['Por qué usamos los datos','Tratamos datos para responder, gestionar pruebas y suscripciones, activar, renovar y dar soporte. Según el caso, las bases jurídicas son medidas precontractuales, ejecución de contratos, intereses legítimos de seguridad y obligaciones legales. Los mensajes comerciales opcionales requieren una base válida y, cuando proceda, consentimiento.'],
- ['Pagos y comunicaciones externas','Los pagos se acuerdan mediante soporte, no con una pasarela en este sitio. Las plataformas de mensajería y pago que elijas aplican sus propias políticas. No envíes números completos de tarjeta, contraseñas ni credenciales sensibles por el formulario o el chat.'],
- ['Proveedores y cesión de datos','Podemos utilizar Cloudflare para alojar y proteger el sitio. Google Fonts puede generar solicitudes a Google. Las herramientas de formularios y verificación se usarán si se configuran. WhatsApp o Telegram también tratará tus mensajes en sus plataformas. No vendemos datos personales a anunciantes.'],
- ['Cookies y almacenamiento local','El navegador guarda tu idioma en almacenamiento local y algunos avisos en almacenamiento de sesión. Los proveedores de seguridad pueden usar cookies necesarias. Si añadimos herramientas opcionales de análisis o publicidad, actualizaremos el aviso y pediremos el consentimiento que corresponda. Puedes borrar estos datos en tu navegador.'],
- ['Durante cuánto tiempo guardamos datos','Conservamos solicitudes y registros de soporte solo el tiempo razonablemente necesario para atenderte, administrar suscripciones, resolver disputas o cumplir obligaciones legales. Algunos registros financieros pueden requerir más tiempo. Pregunta a soporte por los datos de tu caso.'],
- ['Tratamiento internacional y seguridad','Como atendemos a usuarios de distintos países, los proveedores pueden tratar información fuera del tuyo. Se requieren garantías adecuadas para transferencias internacionales cuando la ley lo exija. Aplicamos medidas razonables de protección, pero ninguna plataforma puede garantizar seguridad absoluta.'],
- ['Tus derechos de privacidad','Según tu lugar de residencia, puedes solicitar acceso, rectificación, supresión, limitación, portabilidad, oposición o retirar el consentimiento. Contacta con soporte; quizá debamos verificar tu identidad. También puedes reclamar ante tu autoridad de protección de datos.'],
- ['Menores y cambios','Las suscripciones se dirigen a adultos que pueden contratar legalmente. No solicitamos conscientemente pruebas a menores. Si cambian el servicio, los proveedores o las leyes, podremos actualizar esta política y su fecha.']
+  ["Información que recopilamos",[
+   "Recopilamos lo que necesitamos para ofrecer Tellyro:",
+   [
+    "**Información de la cuenta:** nombre, correo, país, opciones de prueba o plan, mensajes, datos de acceso y fechas del plan.",
+    "**Datos de pago:** estado, método y referencia del pago. Este sitio no recoge datos de tarjeta.",
+    "**Datos de uso:** páginas solicitadas, eventos de seguridad, apertura del enlace de tu cuenta y qué guía te trajo.",
+    "**Información del dispositivo:** tipo de dispositivo, navegador, dirección IP y, para la instalación, dirección MAC o clave del dispositivo."]]],
+  ["Cómo usamos tu información",[
+   [
+    "Para ofrecer y mantener el servicio",
+    "Para configurar y gestionar pruebas, suscripciones y renovaciones",
+    "Para enviar correos de la cuenta y recordatorios",
+    "Para dar atención al cliente",
+    "Para hacer seguimiento de las renovaciones y enviar correos comerciales y ofertas",
+    "Para mantener seguro el servicio y mejorarlo"],
+   "Nuestras bases legales son tu solicitud, nuestro acuerdo contigo, nuestro interés legítimo en un servicio seguro y nuestras obligaciones legales."]],
+  ["Seguridad de los datos",[
+   "Protegemos tus datos con conexiones cifradas (HTTPS), contraseñas de las cuentas de streaming guardadas cifradas y un inicio de sesión para nuestra zona de administración. Ningún servicio en línea es totalmente seguro."]],
+  ["Servicios de terceros",[
+   "Usamos otras empresas para el alojamiento y la seguridad (Cloudflare), nuestra base de datos (Supabase, en Alemania), el correo (Resend), las fuentes (Google) y el chat de soporte (Telegram y WhatsApp). Tienen sus propias políticas de privacidad y pueden tratar datos fuera de tu país. No vendemos tus datos a anunciantes."]],
+  ["Conservación de los datos",[
+   "Guardamos tus datos para ofrecer el servicio, hacer seguimiento de las renovaciones y enviar correos comerciales. Si nos pides borrarlos, los eliminaremos de nuestra base de datos en un plazo de 30 días, salvo que debamos conservarlos por ley o por una disputa."]],
+  ["Tus derechos",[
+   "Tienes derecho a: acceder a tus datos personales; pedir que se corrijan o se borren; dejar de recibir correos comerciales; y obtener una copia de tus datos. También puedes reclamar ante tu autoridad de protección de datos."]],
+  ["Cookies",[
+   "No usamos cookies publicitarias ni de rastreo. Tu navegador guarda tu idioma y que has visto nuestra oferta de bienvenida. Cloudflare puede instalar una cookie necesaria para la seguridad."]],
+  ["Privacidad de los menores",[
+   "Nuestro servicio es para adultos. No recopilamos a sabiendas datos personales de menores."]],
+  ["Cambios en esta política",[
+   "Podemos actualizar esta política de vez en cuando. Los cambios aparecen en esta página con una fecha nueva."]],
+  ["Contacto",[
+   "Para dudas de privacidad, escribe a nuestro equipo de soporte por [Telegram](tg) o [WhatsApp](wa)."]]
  ],
  terms:[
- ['Acerca de Tellyro y estas condiciones','Estas condiciones se aplican al sitio, las pruebas y las suscripciones contratadas con soporte. Léelas antes de pagar. Tellyro es el nombre del servicio. Las condiciones confirmadas al contratar se aplican sin eliminar derechos obligatorios del consumidor.'],
- ['Servicio y contenidos','Tellyro ayuda con suscripciones y el acceso al entretenimiento descrito en el plan. La suscripción es para uso personal y no transmite propiedad de canales, películas, marcas ni obras de terceros. Los derechos de sus titulares se mantienen. La disponibilidad, calidad y catálogo pueden variar por causas técnicas o legales. Solo puede accederse a contenido disponible legítimamente.'],
- ['Planes, precios y pagos','El sitio muestra duración, dispositivos y precios totales en dólares estadounidenses. Confirma con soporte el importe final, impuestos, posibles comisiones, método de pago y activación antes de pagar. Los pagos se acuerdan en WhatsApp o Telegram, no en el formulario de prueba. Pedir una prueba no es una compra; el periodo de pago comienza al activarse la cuenta.'],
- ['Pruebas gratuitas y activación','La duración y funciones de las pruebas pueden ser limitadas. El equipo debe confirmar y facilitar el acceso; enviar el formulario no garantiza activación ni entrega inmediata. No se requieren datos de pago para pedir una prueba.'],
- ['Cuentas y límites de dispositivos','Cada cuenta permite una sola reproducción simultánea. Para dos o tres dispositivos a la vez se necesita el número correspondiente de cuentas o conexiones. No compartas ni revendas credenciales, no eludas límites ni redistribuyas contenidos protegidos sin permiso. Cierra la reproducción en el dispositivo anterior antes de cambiar.'],
- ['Dispositivos, internet y disponibilidad','Debes disponer de internet y un dispositivo compatible. Consulta con soporte antes de comprar. Mantenimiento, red o cambios de proveedores pueden causar interrupciones. Las cifras de contenido o rendimiento no garantizan acceso ininterrumpido ni un catálogo fijo.'],
- ['Cancelación, renovación y vencimiento','La suscripción termina en la fecha acordada salvo renovación. Contacta con soporte para renovar, modificar o cancelar. Cualquier renovación automática debe explicarse y aceptarse por separado antes del pago. Dejar de usar una cuenta no genera por sí mismo derecho a devolución.'],
- ['Reembolsos y derechos del consumidor','Nuestra política voluntaria permite solicitar a soporte un reembolso durante los primeros tres (3) días desde la activación. Este plazo no limita los derechos legales obligatorios de desistimiento, conformidad o reembolso. En la UE y el Reino Unido pueden aplicarse otras normas de venta a distancia y contenido digital. Renunciar al desistimiento puede exigir consentimiento y reconocimiento explícitos; usar el sitio no equivale a renunciar.'],
- ['Uso responsable y terceros','Utiliza el servicio conforme a la ley y la propiedad intelectual. Las aplicaciones, dispositivos, pagos y mensajerías de terceros tienen sus propios términos. Permanecen vigentes las responsabilidades impuestas por ley.'],
- ['Cambios, preguntas y reclamaciones','Podremos modificar estas condiciones para futuras compras. Las modificaciones importantes de suscripciones existentes se comunicarán cuando sea obligatorio, sin eliminar tus derechos. Para preguntas o reclamaciones, utiliza WhatsApp o Telegram oficiales.']
+  ["Aceptación de los términos",[
+   "Estos términos se aplican a tellyro.com, a las pruebas gratuitas y a las suscripciones. Al usar nuestro servicio, los aceptas. Si no estás de acuerdo, no lo uses."]],
+  ["Descripción del servicio",[
+   "Tellyro ofrece contenidos en streaming, como televisión en directo, películas y series, además de ayuda para la instalación. Necesitas un dispositivo compatible, una app reproductora y una conexión a internet estable."]],
+  ["Prueba gratuita y tu cuenta",[
+   "La prueba gratuita no requiere datos de pago y se admite una solicitud por correo electrónico. Para activarla, escribe a nuestro equipo por WhatsApp o Telegram. Creamos tu cuenta y enviamos tus datos de acceso por correo o en el chat. La solicitud o el correo de confirmación no activan la prueba.",
+   "Mantén en privado tus datos de acceso. Eres responsable de tu cuenta."]],
+  ["Suscripción y pagos",[
+   "Los planes duran 1, 3, 6, 12 o 24 meses y permiten 1, 2 o 3 dispositivos a la vez. Los precios son en USD por todo el periodo.",
+   "Para pagar, escríbenos por [Telegram](tg) o [WhatsApp](wa); este sitio no cobra pagos. Antes de pagar, confirma el precio total y los posibles cargos. Tu plan empieza cuando confirmamos tu pago.",
+   "Termina en su fecha de vencimiento si no lo renuevas. El sitio nunca renueva automáticamente. Para cancelar o cambiar un plan, contacta con soporte. Dejar de usarlo no da por sí solo derecho a un reembolso."]],
+  ["Reembolsos",[
+   "Puedes pedir un reembolso durante los primeros tres días después de la activación. Los mismos tres días se aplican tras activarse una renovación. Cada solicitud se revisa; el reembolso no está garantizado. Los reembolsos posteriores quedan a nuestra discreción.",
+   "Escríbenos por [Telegram](tg) o [WhatsApp](wa) con tu correo, usuario, plan, fecha y método de pago y, si la tienes, tu referencia PR-. No envíes números de tarjeta.",
+   "Esto no limita tus derechos legales como consumidor, incluido cualquier derecho de desistimiento en la UE o el Reino Unido."]],
+  ["Uso aceptable",[
+   "El servicio es solo para uso personal, con una reproducción a la vez por cuenta. No compartas ni revendas tus datos de acceso, no eludas límites ni medidas de seguridad, no redistribuyas ni grabes contenidos sin permiso y no uses el servicio de forma ilegal."]],
+  ["Aviso sobre los contenidos",[
+   "No adquieres ninguna propiedad sobre canales, programas, películas ni marcas. Los canales, los títulos y la calidad pueden variar según la región o cambiar. Ve solo contenidos disponibles legalmente donde vives."]],
+  ["Disponibilidad del servicio",[
+   "Procuramos que el servicio sea fiable, pero no prometemos un acceso ininterrumpido. El mantenimiento, la red y los cambios de proveedores pueden interrumpirlo. El número de canales y títulos no está garantizado."]],
+  ["Limitación de responsabilidad",[
+   "En la medida que permita la ley, no respondemos de daños indirectos por usar o no poder usar el servicio, ni de apps, dispositivos y plataformas de terceros. Los derechos y responsabilidades que la ley no permite limitar no se ven afectados."]],
+  ["Cambios y contacto",[
+   "Podemos actualizar estos términos para futuros pedidos. Cuando la ley lo exija, te avisaremos de cambios importantes en un plan vigente. Para dudas o reclamaciones, escríbenos por [Telegram](tg) o [WhatsApp](wa)."]]
  ]},
 it:{
  privacy:[
- ['Chi siamo e come contattarci','Questa informativa spiega come il sito e il supporto Tellyro trattano i dati personali. Tellyro è il nome del servizio. Per richieste sulla privacy, accesso ai dati o reclami, usa i link ufficiali WhatsApp o Telegram. Prima di acquistare puoi richiedere i dati legali del fornitore.'],
- ['Dati che raccogliamo','Quando richiedi una prova o assistenza possiamo ricevere nome, e-mail, Paese, dispositivo, preferenze, messaggi e dati relativi agli abbonamenti. I fornitori di hosting e sicurezza possono trattare IP, browser, richieste di pagine e registri di sicurezza. Il modulo di prova non richiede dati della carta di credito.'],
- ['Perché utilizziamo le informazioni','Usiamo i dati per rispondere alle richieste, gestire prove, abbonamenti, attivazioni, rinnovi e assistenza. Secondo il caso, le basi giuridiche comprendono misure precontrattuali, contratto, interessi legittimi di sicurezza e obblighi legali. Il marketing facoltativo richiede una base valida e, quando necessario, il consenso.'],
- ['Pagamenti e comunicazioni di terzi','I pagamenti si organizzano tramite supporto e non nel checkout di questo sito. Le piattaforme di pagamento e messaggistica scelte applicano le proprie informative. Non inviare numeri completi di carte, password o credenziali sensibili tramite modulo o chat.'],
- ['Fornitori e condivisione','Possiamo utilizzare Cloudflare per hosting e sicurezza. Google Fonts può comportare richieste a Google. Strumenti per moduli e verifiche possono essere utilizzati se configurati. WhatsApp e Telegram trattano anche le comunicazioni sulle rispettive piattaforme. Non vendiamo dati personali agli inserzionisti.'],
- ['Cookie e archiviazione locale','La lingua scelta viene conservata nel browser e alcuni avvisi usano lo spazio della sessione. I fornitori di sicurezza possono impostare cookie necessari. Se aggiungiamo analisi o pubblicità facoltative, aggiorneremo l’informativa e chiederemo il consenso quando richiesto. Puoi cancellare i dati dalle impostazioni del browser.'],
- ['Conservazione dei dati','Conserviamo richieste e assistenza per il tempo ragionevolmente necessario a rispondere, gestire abbonamenti, controversie e obblighi legali. Alcuni documenti finanziari possono richiedere periodi più lunghi. Contatta il supporto per informazioni sui tuoi dati.'],
- ['Trattamento internazionale e sicurezza','Poiché operiamo con utenti di vari Paesi, alcuni fornitori possono trattare dati all’estero. Dove richiesto devono esistere garanzie adeguate per i trasferimenti internazionali. Adottiamo misure ragionevoli, ma nessun servizio online può garantire sicurezza assoluta.'],
- ['I tuoi diritti','Secondo il Paese puoi richiedere accesso, rettifica, cancellazione, limitazione, portabilità, opporti a determinati trattamenti o revocare il consenso. Contatta il supporto; potrebbe essere necessaria una verifica dell’identità. Puoi anche rivolgerti all’autorità competente per la protezione dei dati.'],
- ['Minori e aggiornamenti','Gli abbonamenti sono rivolti agli adulti legalmente in grado di contrattare. Non richiediamo consapevolmente prove a minori. In caso di modifiche al servizio o alla normativa potremo aggiornare l’informativa e la data.']
+  ["Informazioni che raccogliamo",[
+   "Raccogliamo ciò che serve per fornire Tellyro:",
+   [
+    "**Dati dell’account:** nome, e-mail, paese, scelte per prova o piano, messaggi, dati di accesso e date del piano.",
+    "**Dati di pagamento:** stato, metodo e riferimento del pagamento. Questo sito non raccoglie dati di carte.",
+    "**Dati di utilizzo:** pagine richieste, eventi di sicurezza, apertura del link del tuo account e quale guida ti ha portato.",
+    "**Dati del dispositivo:** tipo di dispositivo, browser, indirizzo IP e, per l’installazione, indirizzo MAC o chiave del dispositivo."]]],
+  ["Come usiamo le tue informazioni",[
+   [
+    "Per fornire e mantenere il servizio",
+    "Per configurare e gestire prove, abbonamenti e rinnovi",
+    "Per inviare e-mail sull’account e promemoria",
+    "Per fornire assistenza clienti",
+    "Per ricontattarti sui rinnovi e inviare e-mail commerciali e offerte",
+    "Per mantenere sicuro il servizio e migliorarlo"],
+   "Le nostre basi giuridiche sono la tua richiesta, il nostro accordo con te, il legittimo interesse a un servizio sicuro e gli obblighi di legge."]],
+  ["Sicurezza dei dati",[
+   "Proteggiamo i tuoi dati con connessioni cifrate (HTTPS), password degli account di streaming conservate cifrate e un accesso obbligatorio per la nostra area di amministrazione. Nessun servizio online è del tutto sicuro."]],
+  ["Servizi di terze parti",[
+   "Ci affidiamo ad altre aziende per hosting e sicurezza (Cloudflare), il database (Supabase, in Germania), l’e-mail (Resend), i caratteri (Google) e la chat di assistenza (Telegram e WhatsApp). Hanno proprie informative sulla privacy e possono trattare dati fuori dal tuo paese. Non vendiamo i tuoi dati agli inserzionisti."]],
+  ["Conservazione dei dati",[
+   "Conserviamo i tuoi dati per fornire il servizio, ricontattarti sui rinnovi e inviare e-mail commerciali. Se ci chiedi di cancellarli, li rimuoviamo dal nostro database entro 30 giorni, salvo che dobbiamo conservarli per legge o per una controversia."]],
+  ["I tuoi diritti",[
+   "Hai il diritto di: accedere ai tuoi dati personali; chiederne la correzione o la cancellazione; non ricevere più e-mail commerciali; e ottenerne una copia. Puoi anche presentare reclamo all’autorità per la protezione dei dati."]],
+  ["Cookie",[
+   "Non usiamo cookie pubblicitari o di tracciamento. Il browser memorizza la tua lingua e che hai visto la nostra offerta di benvenuto. Cloudflare può impostare un cookie necessario per la sicurezza."]],
+  ["Privacy dei minori",[
+   "Il nostro servizio è per adulti. Non raccogliamo consapevolmente dati personali di minori."]],
+  ["Modifiche a questa informativa",[
+   "Possiamo aggiornare questa informativa di tanto in tanto. Le modifiche compaiono in questa pagina con una nuova data."]],
+  ["Contattaci",[
+   "Per domande sulla privacy, scrivi al nostro team di assistenza su [Telegram](tg) o [WhatsApp](wa)."]]
  ],
  terms:[
- ['Informazioni su Tellyro e questi termini','Questi termini si applicano al sito, alle prove e agli abbonamenti organizzati dal supporto. Leggili prima di pagare. Tellyro è il nome del servizio. Valgono le condizioni comunicate al momento dell’ordine senza escludere i diritti inderogabili dei consumatori.'],
- ['Servizi e contenuti','Tellyro fornisce assistenza agli abbonamenti e accesso al servizio di intrattenimento descritto nel piano. L’abbonamento è per uso personale e non trasferisce la proprietà di canali, film, marchi o opere di terzi. I diritti dei titolari restano invariati. Catalogo, qualità e disponibilità possono cambiare per motivi tecnici o legali. È consentito accedere solo ai contenuti legalmente disponibili.'],
- ['Piani, prezzi e pagamenti','Il sito indica durata, numero di dispositivi e prezzi totali in dollari USA. Prima del pagamento conferma importo finale, tasse, commissioni, metodo e attivazione con il supporto. I pagamenti si organizzano su WhatsApp o Telegram, non con il modulo di prova. La richiesta di prova non è un acquisto; il periodo pagato inizia all’attivazione confermata.'],
- ['Prove gratuite e attivazione','La durata e le funzioni delle prove possono essere limitate. Il team deve confermare e fornire l’accesso; inviare il modulo non garantisce attivazione o consegna immediata. Non servono dati di pagamento per una prova.'],
- ['Account e limiti dei dispositivi','Ogni account consente un solo flusso alla volta. Per due o tre dispositivi contemporanei servono account o connessioni corrispondenti. Non condividere o rivendere le credenziali, non aggirare i limiti e non ridistribuire contenuti protetti senza autorizzazione. Chiudi la riproduzione sul dispositivo precedente prima di cambiarlo.'],
- ['Dispositivi, internet e disponibilità','Serve una connessione adeguata e un dispositivo compatibile. Verifica la compatibilità prima di acquistare. Manutenzione, problemi di rete o modifiche di fornitori possono causare interruzioni. Dati su prestazioni e quantità dei contenuti non garantiscono un catalogo fisso o accesso continuo.'],
- ['Annullamento, rinnovi e scadenza','L’abbonamento scade alla data concordata se non rinnovato. Contatta il supporto per rinnovi, modifiche o annullamenti. Un eventuale rinnovo automatico deve essere comunicato e accettato separatamente prima del pagamento. Smettere di usare l’account non dà automaticamente diritto al rimborso.'],
- ['Rimborsi e diritti dei consumatori','La nostra politica volontaria consente di richiedere un rimborso entro i primi tre (3) giorni dall’attivazione contattando il supporto. Questo termine non limita i diritti obbligatori di recesso, conformità o rimborso previsti dalla legge. Nell’UE e nel Regno Unito possono applicarsi ulteriori norme sui contratti a distanza e contenuti digitali. Per perdere il diritto di recesso possono essere necessari consenso e presa d’atto espliciti: usare il sito non equivale a rinunciarvi.'],
- ['Uso corretto e servizi di terzi','Usa sito e servizio nel rispetto della legge e dei diritti di proprietà intellettuale. App, dispositivi, pagamenti e messaggistica di terzi hanno condizioni proprie. Restano valide le responsabilità previste inderogabilmente dalla legge.'],
- ['Modifiche, domande e reclami','Possiamo aggiornare i termini per futuri ordini. Le modifiche importanti agli abbonamenti in corso saranno comunicate quando richiesto, senza togliere diritti legali. Per domande e reclami contatta i canali WhatsApp o Telegram ufficiali.']
+  ["Accettazione dei termini",[
+   "Questi termini si applicano a tellyro.com, alle prove gratuite e agli abbonamenti. Usando il nostro servizio li accetti. Se non sei d’accordo, non usarlo."]],
+  ["Descrizione del servizio",[
+   "Tellyro offre contenuti in streaming, come TV in diretta, film e serie, oltre all’aiuto per l’installazione. Servono un dispositivo compatibile, un’app di riproduzione e una connessione internet stabile."]],
+  ["Prova gratuita e il tuo account",[
+   "La prova gratuita non richiede dati di pagamento ed è possibile una richiesta per indirizzo e-mail. Per attivarla, scrivi al nostro team su WhatsApp o Telegram. Creiamo il tuo account e inviamo i dati di accesso via e-mail o in chat. La richiesta o l’e-mail di conferma da sole non sono un’attivazione.",
+   "Tieni riservati i dati di accesso. Sei responsabile del tuo account."]],
+  ["Abbonamento e pagamenti",[
+   "I piani durano 1, 3, 6, 12 o 24 mesi e valgono per 1, 2 o 3 dispositivi contemporaneamente. I prezzi sono in USD per l’intero periodo.",
+   "Per pagare, scrivici su [Telegram](tg) o [WhatsApp](wa); questo sito non riceve pagamenti. Prima di pagare, conferma il prezzo totale ed eventuali costi. Il piano inizia quando confermiamo il tuo pagamento.",
+   "Termina alla scadenza se non lo rinnovi. Il sito non rinnova mai automaticamente. Per annullare o cambiare un piano, contatta l’assistenza. Smettere di usarlo non dà di per sé diritto a un rimborso."]],
+  ["Rimborsi",[
+   "Puoi chiedere un rimborso entro i primi tre giorni dall’attivazione. Gli stessi tre giorni valgono dopo l’attivazione di un rinnovo. Ogni richiesta viene esaminata; il rimborso non è garantito. I rimborsi successivi sono a nostra discrezione.",
+   "Scrivici su [Telegram](tg) o [WhatsApp](wa) con e-mail, nome utente, piano, data e metodo di pagamento e, se presente, il riferimento PR-. Non inviare numeri di carta.",
+   "Ciò non limita i tuoi diritti di consumatore previsti dalla legge, compreso un eventuale diritto di recesso nell’UE o nel Regno Unito."]],
+  ["Uso consentito",[
+   "Il servizio è solo per uso personale, con una sola riproduzione alla volta per account. Non condividere né rivendere i dati di accesso, non aggirare limiti o sicurezza, non ridistribuire né registrare contenuti senza permesso e non usare il servizio in modo illecito."]],
+  ["Avvertenza sui contenuti",[
+   "Non acquisisci alcuna proprietà su canali, programmi, film o marchi. Canali, titoli e qualità possono variare in base alla zona o cambiare. Guarda solo contenuti disponibili legalmente dove vivi."]],
+  ["Disponibilità del servizio",[
+   "Cerchiamo di offrire un servizio affidabile, ma non promettiamo un accesso ininterrotto. Manutenzione, problemi di rete e cambiamenti dei fornitori possono interromperlo. Il numero di canali e titoli non è garantito."]],
+  ["Limitazione di responsabilità",[
+   "Nei limiti consentiti dalla legge, non rispondiamo di danni indiretti legati all’uso o all’impossibilità di usare il servizio, né di app, dispositivi e piattaforme di terzi. Restano fermi i diritti e le responsabilità che la legge non consente di limitare."]],
+  ["Modifiche e contatti",[
+   "Possiamo aggiornare questi termini per gli ordini futuri. Quando la legge lo richiede, ti informeremo delle modifiche importanti a un piano in corso. Per domande o reclami, scrivici su [Telegram](tg) o [WhatsApp](wa)."]]
  ]}
 };
-const docType=document.body.dataset.legal;
+const LINKS={"tg":"https://t.me/tellyrosupport","wa":"https://wa.me/message/KH6DHKLQHRNPO1","privacy":"/privacy","terms":"/terms"};
+const docType=document.body.dataset.legal,other=docType==='privacy'?'terms':'privacy';
 const sections=Array.from(document.querySelectorAll('.policy > section'));
-const english=sections.map(s=>({title:s.querySelector('.section-name').textContent, paragraphs:Array.from(s.querySelectorAll('p')).map(p=>p.textContent)}));
+const body=s=>Array.from(s.children).filter(c=>c.tagName!=='H2');
+// Keep the English exactly as the HTML delivered it, so switching back needs no second copy of the text.
+const english=sections.map(s=>({title:s.querySelector('.section-name').textContent,nodes:body(s).map(n=>n.cloneNode(true))}));
+const ui=['.breadcrumbs','.eyebrow','.hero h1','.hero .lead','.tag','.toc-title','.mobile-toc summary','.back span','[data-card="title"]','[data-card="text"]','[data-card="alt"]','[data-card="primary"]','[data-card="secondary"]']
+ .map(sel=>document.querySelector(sel)).map(el=>[el,el.innerHTML]);
+const foot=Array.from(document.querySelectorAll('.footlinks a')).map(a=>[a,a.textContent]);
+const englishTitle=document.title;
 function setText(selector,val){const el=document.querySelector(selector);if(el)el.textContent=val}
+function rich(el,text){const re=/\*\*([^*]+)\*\*|\[([^\]]+)\]\((tg|wa|privacy|terms)\)/g;let last=0,m;
+ while((m=re.exec(text))){el.append(text.slice(last,m.index));
+  if(m[1]){const b=document.createElement('strong');b.textContent=m[1];el.append(b)}
+  else{const a=document.createElement('a');a.textContent=m[2];a.href=LINKS[m[3]];if(a.getAttribute('href').startsWith('https:')){a.target='_blank';a.rel='noopener noreferrer'}el.append(a)}
+  last=re.lastIndex}
+ el.append(text.slice(last));return el}
+const block=b=>{if(!Array.isArray(b))return rich(document.createElement('p'),b);const ul=document.createElement('ul');b.forEach(t=>ul.append(rich(document.createElement('li'),t)));return ul};
+function fill(i,title,nodes){const s=sections[i];s.querySelector('.section-name').textContent=title;body(s).forEach(n=>n.remove());s.append(...nodes);
+ document.querySelectorAll('.toc-links').forEach(nav=>{nav.querySelectorAll('a')[i].textContent=title})}
 function setLang(raw){const lang=locales.includes(raw)?raw:'en',copy=ux[lang];document.documentElement.lang=lang;document.getElementById('site-lang').value=lang;
 if(copy){
- const orig=docType==='privacy'?'privacy':'terms',other=orig==='privacy'?'terms':'privacy';
- setText('.breadcrumbs > a',copy.home);document.querySelector('.breadcrumbs').lastChild.textContent=copy[orig];
+ setText('.breadcrumbs > a',copy.home);document.querySelector('.breadcrumbs').lastChild.textContent=copy[docType];
  setText('.eyebrow',copy[docType==='privacy'?'eyebrowPrivacy':'eyebrowTerms']);
- const h=document.querySelector('.hero h1');h.replaceChildren(document.createTextNode(copy[docType==='privacy'?'privacyLead':'termsLead']+' '));const em=document.createElement('em');em.textContent=copy[docType==='privacy'?'privacyEm':'termsEm'];h.append(em);
- setText('.hero .lead',copy[docType==='privacy'?'privacySubtitle':'termsSubtitle']);setText('.tag', '● '+copy.updated);
+ const h=document.querySelector('.hero h1');h.replaceChildren(document.createTextNode(copy[docType+'Lead']+' '));const em=document.createElement('em');em.textContent=copy[docType+'Em'];h.append(em);
+ setText('.hero .lead',copy[docType+'Subtitle']);setText('.tag','● '+copy.updated);
  setText('.toc-title',copy.on);setText('.mobile-toc summary',copy.jump);setText('.back span',copy.back);
- setText('.next strong',copy.question);setText('.next p',copy.questionDesc);setText('.next:nth-of-type(2) strong',copy.help);setText('.next:nth-of-type(2) p',copy.helpDesc);
- const n=document.querySelector('.next-link');n.textContent=copy.read+' '+copy[other]+' →';
- document.querySelectorAll('.footlinks a').forEach(a=>{let path=(a.getAttribute('href')||'').replace(/^\//,'').replace(/\.html$/,'');if(path===''||path==='index')a.textContent=copy.home;else if(path==='privacy')a.textContent=copy.privacy;else if(path==='terms')a.textContent=copy.terms;else if(path==='client')a.textContent=copy.area;});
- const trs=translations[lang][docType];
- sections.forEach((section,i)=>{section.querySelector('.section-name').textContent=trs[i][0];section.querySelectorAll('p').forEach(p=>p.remove());const p=document.createElement('p');p.textContent=trs[i][1];section.append(p)});
- document.querySelectorAll('.toc-links').forEach(nav=>nav.querySelectorAll('a').forEach((a,i)=>{a.textContent=trs[i][0]}));
+ const [title,text,primary,secondary]=cards[lang][docType];
+ setText('[data-card="title"]',title);setText('[data-card="text"]',text);setText('[data-card="alt"]',cards[lang].alt);setText('[data-card="primary"]',primary);setText('[data-card="secondary"]',secondary);
+ foot.forEach(([a,en])=>{const path=(a.getAttribute('href')||'').replace(/^\//,'').replace(/\.html$/,'');a.textContent=path===''||path==='index'?copy.home:path==='privacy'?copy.privacy:path==='terms'?copy.terms:path==='client'?copy.area:en});
+ translations[lang][docType].forEach(([title,blocks],i)=>fill(i,title,blocks.map(block)));
  document.title=copy[docType]+' | Tellyro';
 }else{
- document.querySelector('.breadcrumbs').lastChild.textContent=docType==='privacy'?'Privacy Policy':'Terms of Service';
- setText('.eyebrow',docType==='privacy'?'PRIVACY & DATA':'SUBSCRIPTIONS & SERVICE');
- const h=document.querySelector('.hero h1');h.replaceChildren(document.createTextNode(docType==='privacy'?'Your privacy, ':'Simple terms. '));const em=document.createElement('em');em.textContent=docType==='privacy'?'clearly explained.':'Clear expectations.';h.append(em);
- setText('.hero .lead',docType==='privacy'?'What we collect, why we use it, and the choices you have when you visit Tellyro, request a trial or contact support.':'Your subscription, device limits, refunds and consumer rights — explained in straightforward language.');
- setText('.tag','● Last updated: 23 October 2026');setText('.toc-title','On this page');setText('.mobile-toc summary','Jump to a section');setText('.back span','Back to website');setText('.breadcrumbs > a','Home');setText('.next strong','Questions about this policy?');setText('.next p','Our support team can help you understand these details.');setText('.next:nth-of-type(2) strong','Need assistance?');setText('.next:nth-of-type(2) p','Contact the official Tellyro team directly.');
- setText('.next-link', 'Read '+(docType==='privacy'?'Terms of Service':'Privacy Policy')+' →');
- document.querySelectorAll('.footlinks a').forEach(a=>{let path=(a.getAttribute('href')||'').replace(/^\//,'').replace(/\.html$/,'');if(path===''||path==='index')a.textContent='Home';else if(path==='privacy')a.textContent='Privacy Policy';else if(path==='terms')a.textContent='Terms of Service';else if(path==='client')a.textContent='Client Area';});
- sections.forEach((section,i)=>{section.querySelector('.section-name').textContent=english[i].title;section.querySelectorAll('p').forEach(p=>p.remove());english[i].paragraphs.forEach(t=>{const p=document.createElement('p');p.textContent=t;section.append(p)})});
- document.querySelectorAll('.toc-links').forEach(nav=>nav.querySelectorAll('a').forEach((a,i)=>a.textContent=english[i].title));
- document.title=(docType==='privacy'?'Privacy Policy':'Terms of Service')+' | Tellyro';
+ ui.forEach(([el,html])=>{el.innerHTML=html});foot.forEach(([a,text])=>{a.textContent=text});
+ english.forEach((s,i)=>fill(i,s.title,s.nodes.map(n=>n.cloneNode(true))));
+ document.title=englishTitle;
 }
 try{localStorage.setItem('tellyro-lang',lang)}catch{}
 }
 let initial='en';try{initial=(new URLSearchParams(location.search).get('lang')||localStorage.getItem('tellyro-lang')||navigator.language.slice(0,2)||'en').toLowerCase()}catch{}
 document.getElementById('site-lang').addEventListener('change',e=>setLang(e.target.value));setLang(initial);
+// A translation changes the height of the text above a linked section, so go to the section again.
+if(document.documentElement.lang!=='en'&&location.hash){const target=document.getElementById(location.hash.slice(1));if(target)target.scrollIntoView()}
 })();

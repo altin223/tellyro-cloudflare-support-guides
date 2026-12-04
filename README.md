@@ -9,6 +9,7 @@ Static marketing site for Tellyro (live TV, movies & series), built for Cloudfla
 | `index.html` | Home: features, pricing, trial form, devices, support, FAQ |
 | `installation.html` | Device-by-device installation guides |
 | `order.html` | Purchase / renewal request page, opened from **Choose Plan** and **Renew your plan** in Pricing (`?type=purchase\|renewal&devices=&months=`). It saves a request through the backend's `purchase-request` function; it never takes a payment. |
+| `blog/` | Blog hub and article pages, generated from `blog-src/articles.json` (see "Blog" below) |
 | `client.html` | Client Area ("coming soon") |
 | `account.html` | "View & Copy Account Details", opened from the button in a Tellyro account email (`#t=` secret, scoped, expiring link; never cached or indexed). Copy buttons for each detail. |
 
@@ -16,6 +17,17 @@ The images used by the customer emails (logo, artwork, icons) are in `assets/ema
 | `privacy.html`, `terms.html` | Legal pages |
 
 Assets live in `assets/`: `i18n.js` and `legal.js` hold the translations (EN/DE/TR/FR/ES/IT), `help-data.js` holds the installation guide content, and `config.js` holds the public config. Photos are in `assets/img/` (responsive WebP); sources and licence notes are in [`assets/img/CREDITS.md`](assets/img/CREDITS.md).
+
+## Blog (tellyro.com/blog/)
+
+Static, individually indexable articles at `/blog/` and `/blog/<slug>/` (trailing slash is the one canonical form; Cloudflare redirects the no-slash and `index.html` forms to it in one hop). White and soft-blue theme in `assets/blog.css`, small helper script `assets/blog.js` (mobile menu + device filter; every article is also a plain link in the HTML, so nothing needs JavaScript).
+
+- **Source of truth:** `blog-src/articles.json` (title, meta description, category, `published` / `modified` dates, sources, Markdown `body`). Dates are set by hand and are never refreshed automatically; change `modified` only when an article really changes.
+- **Generate the pages:** `node blog-src/build.mjs` (no dependencies). It writes `blog/index.html` and `blog/<slug>/index.html`, refreshes the blog URLs in `sitemap.xml` and fills the two generated blocks marked `<!-- blog:featured:start/end -->` in `index.html` and `<!-- blog:install:start/end -->` in `installation.html`. `node blog-src/build.mjs --check` writes nothing and exits 1 if anything is out of date.
+- **Add an article:** add an object to `articles.json` (flags `featuredOnHub`, `featuredOnHome`, `linkedFromInstallation` choose where it is linked), run the generator, preview, deploy. Use one of the categories listed in `build.mjs` (`CATEGORIES`).
+- `blog-src/` is listed in `.assetsignore`, so the source and generator stay in the repository but are not uploaded to Cloudflare.
+- Authors are not shown: pages say "Published by Tellyro" and structured data uses Tellyro as author and publisher. Every article carries a short "About this guide" note (based on the manufacturers' support pages, not tested on every device).
+- tellyro.blog is still running on its own; nothing here redirects or retires it.
 
 ## Installation guide sources
 
