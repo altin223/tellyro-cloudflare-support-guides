@@ -260,10 +260,10 @@ function renderDone(){const {v,o}=lastDone,box=$('#o-done'),msg=message(v,o);
   const a=iconBtn('a',cls,k,tx(k));a.href=href;a.target='_blank';a.rel='noopener noreferrer';a.addEventListener('click',()=>copyText(msg).then(()=>say(true,app),()=>say(false)));acts.append(a)});
  parts.push(lab,pre,acts,status);
  if(o.saved){const n=el('p','pend');n.innerHTML=svg('clock');n.append(el('span',0,tx('pending')+(o.ref?' '+tx('noMail'):'')));parts.push(n)}
- const terms=el('p','fine center'),tl=el('a',0,tx('termsBeforePay'));tl.href='terms.html';terms.append(el('span',0,tx('refundNote')+' '),tl);parts.push(terms);
+ const terms=el('p','fine center'),tl=el('a',0,tx('termsBeforePay'));tl.href='/terms';terms.append(el('span',0,tx('refundNote')+' '),tl);parts.push(terms);
  const foot=el('div','done-foot');
  if(!o.saved){const ed=iconBtn('button','btn navy','edit',tx('edit'));ed.type='button';ed.onclick=showForm;foot.append(ed)}
- const home=iconBtn('a','btn','home',tx('toSite'));home.href='index.html';foot.append(home);parts.push(foot);
+ const home=iconBtn('a','btn','home',tx('toSite'));home.href='/';foot.append(home);parts.push(foot);
  box.replaceChildren(...parts)}
 function showDone(v,o){lastDone={v,o};renderDone();form.hidden=true;$('#o-hero').hidden=true;const box=$('#o-done');box.hidden=false;
  scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});box.focus({preventScroll:true})}

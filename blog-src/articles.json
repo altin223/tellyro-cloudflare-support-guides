@@ -2,6 +2,7 @@
   {
     "slug": "fire-tv-stick-4k-2026-vs-4k-max",
     "title": "Fire TV Stick 4K (2026) vs 4K Max: Check App Compatibility Before Buying",
+    "seoTitle": "Fire TV Stick 4K (2026) vs 4K Max: App Compatibility",
     "metaDescription": "Compare the 2026 Fire TV Stick 4K and the 2023 4K Max. Learn why Vega OS changes app compatibility and what to check before buying.",
     "category": "Fire TV",
     "order": 1,
@@ -54,6 +55,7 @@
   {
     "slug": "lg-tv-restart-app-efficient-memory-use",
     "title": "LG TV Says “Restart the App to Ensure Efficient Memory Use”: What to Do",
+    "seoTitle": "LG TV “Restart the App to Ensure Efficient Memory Use”",
     "metaDescription": "Fix LG webOS memory warnings without immediately resetting your TV. Learn how to restart, remove unused apps and isolate recurring memory problems.",
     "category": "Smart TV",
     "order": 3,
@@ -102,6 +104,7 @@
   {
     "slug": "roku-wifi-connected-but-no-internet",
     "title": "Roku Connected to Wi-Fi but No Internet: How to Read the Network Test",
+    "seoTitle": "Roku Connected to Wi-Fi but No Internet? Read the Test",
     "metaDescription": "Roku says Wi-Fi is connected but apps will not load? Learn to interpret Check connection results and isolate the router, internet or app.",
     "category": "Roku",
     "order": 5,
@@ -126,6 +129,7 @@
   {
     "slug": "google-tv-app-keeps-returning-to-home-screen",
     "title": "Google TV App Keeps Returning to the Home Screen: Fixes to Try",
+    "seoTitle": "Google TV App Keeps Returning to Home Screen: Fixes",
     "metaDescription": "Find out why an app closes back to the Google TV home screen. Try a force stop, cache cleanup, updates and storage checks before clearing data.",
     "category": "Google TV",
     "order": 6,
@@ -154,6 +158,7 @@
   {
     "slug": "streaming-buffers-only-at-night",
     "title": "Streaming Buffers Only at Night? A Practical Evening Troubleshooting Checklist",
+    "seoTitle": "Streaming Buffers Only at Night? Evening Checklist",
     "metaDescription": "Streaming fine during the day but buffering at night? Compare devices, Wi-Fi, wired connections and apps to narrow down the cause.",
     "category": "Troubleshooting",
     "order": 7,

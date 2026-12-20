@@ -220,7 +220,7 @@ function related(a) {
 }
 function articlePage(a) {
   const canonical = url(a);
-  const title = a.title.length <= 52 ? `${a.title} | Tellyro` : a.title;
+  const title = a.seoTitle || (a.title.length <= 52 ? `${a.title} | Tellyro` : a.title);
   const body = renderMarkdown(a.body);
   const schema = [
     { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: a.title, description: a.metaDescription, url: canonical,
