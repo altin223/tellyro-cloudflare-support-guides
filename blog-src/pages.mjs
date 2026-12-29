@@ -50,7 +50,7 @@ const trial = page({
   description: 'Check what you need and request a free Tellyro trial. See how to activate it with our team on WhatsApp or Telegram.',
   eyebrow: 'Free trial',
   h1: 'Try Tellyro <span class="acc">on your device.</span>',
-  lead: 'No payment details are needed to request a trial. After you send your request, message our team on WhatsApp or Telegram to activate it.',
+  lead: 'The free trial lasts 24 hours. No payment details are needed to request a trial. After you send your request, message our team on WhatsApp or Telegram to activate it.',
   body: `<p class="acts"><a class="btn wa" href="/#trial">Request free trial</a></p>
 
 <h2>How the trial works</h2>

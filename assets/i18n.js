@@ -59,7 +59,7 @@ t('Try Tellyro','Tellyro testen','Tellyro’yu dene','Essayez Tellyro','Prueba T
 t('for yourself.','ganz unverbindlich.','kendin gör.','par vous-même.','por ti mismo.','in prima persona.');
 t('Tell us a little about your setup and our team will help you get started.','Erzählen Sie uns kurz von Ihrem Gerät – unser Team hilft Ihnen beim Start.','Cihazınız hakkında biraz bilgi verin, ekibimiz başlamanıza yardımcı olsun.','Parlez-nous de votre appareil et notre équipe vous aidera à démarrer.','Cuéntanos qué dispositivo tienes y nuestro equipo te ayudará a empezar.','Dicci quale dispositivo usi e il nostro team ti aiuterà a iniziare.');
 t('Free trial','Gratis-Test','Ücretsiz deneme','Essai gratuit','Prueba gratuita','Prova gratuita');
-t('Takes about a minute · no payment details needed','Dauert etwa 1 Minute · keine Zahlungsdaten nötig','Yaklaşık 1 dakika · ödeme bilgisi gerekmez','Environ une minute · sans données de paiement','Solo un minuto · sin datos de pago','Circa un minuto · nessun dato di pagamento');
+t('24-hour trial · no payment details needed','24-Stunden-Test · keine Zahlungsdaten nötig','24 saatlik deneme · ödeme bilgisi gerekmez','Essai de 24 heures · sans données de paiement','Prueba de 24 horas · sin datos de pago','Prova di 24 ore · nessun dato di pagamento');
 t('Full Name *','Vollständiger Name *','Ad Soyad *','Nom complet *','Nombre completo *','Nome completo *');
 t('Email Address *','E-Mail-Adresse *','E-posta adresi *','Adresse e-mail *','Correo electrónico *','Indirizzo e-mail *');
 t('Country *','Land *','Ülke *','Pays *','País *','Paese *');
