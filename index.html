@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tellyro | Live TV, Movies &amp; Series Made Easy</title>
-<meta name="description" content="Discover live TV, movies and series with Tellyro. Easy setup, straightforward plans and friendly human support for viewers in Europe and around the world.">
+<title>Live TV, Movies &amp; Series on Your Devices | Tellyro</title>
+<meta name="description" content="Compare Tellyro plans, check your device and request a free trial. Get setup help from our team on WhatsApp or Telegram.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#06112A">
 <link rel="canonical" href="https://tellyro.com/">
@@ -277,6 +277,7 @@ input[aria-invalid=true],select[aria-invalid=true]{border-color:#ff8a8a}
 .aur{position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none;z-index:0}.a1{width:420px;height:420px;background:#3EA6FF;opacity:.32;top:-80px;right:-60px;animation:ad 16s ease-in-out infinite alternate}.a2{width:360px;height:360px;background:#5b5bff;opacity:.2;bottom:-120px;left:-80px;animation:ad 20s ease-in-out infinite alternate-reverse}
 @keyframes ad{to{transform:translate(70px,50px) scale(1.2)}}
 .w-i{display:inline-block;opacity:0;transform:translateY(.6em);animation:wi .8s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*70ms)}@keyframes wi{to{opacity:1;transform:none}}
+#home h1{font-size:clamp(34px,3.7vw,48px);line-height:1.12}
 .hero-media .frame{animation:heroIn 1.3s cubic-bezier(.2,.7,.2,1) .15s both}.hero-media .frame img{animation:heroZoom 2.2s cubic-bezier(.2,.7,.2,1) .15s both}
 @keyframes heroIn{from{opacity:0;clip-path:inset(6% 6% 6% 6% round 28px)}to{opacity:1;clip-path:inset(0 0 0 0 round 28px)}}@keyframes heroZoom{from{transform:scale(1.1)}}
 .hm-chip{animation:chipIn .9s cubic-bezier(.2,.7,.2,1) both}.hm-help{animation-delay:.9s}.hm-live{animation-delay:1.1s}@keyframes chipIn{from{opacity:0;transform:translateY(12px)}}
@@ -314,9 +315,10 @@ const CFG={
 
 <main>
 <section id="home"><div class="wrap hero">
-<div class="rv"><h1>Great entertainment. <em>Made easy.</em></h1>
+<div class="rv"><h1>Watch live TV, movies and series <em>on your favorite devices.</em></h1>
 <p class="sub" style="margin-top:20px">Live TV, movies and series made simple. Enjoy a wide choice of entertainment, easy setup, straightforward plans and helpful support from real people.</p>
 <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px"><a class="btn p" href="#trial">Get Free Trial</a><a class="btn" href="#pricing">Explore Plans</a></div>
+<p class="hint" style="margin-top:14px"><a href="/free-trial" style="color:#8dcaff;text-decoration:underline;text-underline-offset:3px">How the trial works</a> · <a href="/pricing" style="color:#8dcaff;text-decoration:underline;text-underline-offset:3px">Compare plans</a></p>
 <div class="stats"><div><b data-c="channels"></b><span>Live TV Channels</span></div><div><b data-c="library"></b><span>Movies &amp; Series</span></div></div></div>
 <figure class="hero-media"><div class="frame"><img src="assets/img/hero-home-cinema-960.webp" srcset="assets/img/hero-home-cinema-640.webp 640w, assets/img/hero-home-cinema-960.webp 960w, assets/img/hero-home-cinema-1440.webp 1440w" sizes="(max-width:960px) calc(100vw - 40px), 520px" width="1440" height="960" fetchpriority="high" decoding="async" alt="A dark, modern living room with a large TV showing the Tellyro home screen"></div>
 <div class="hm-chip hm-help"><span class="hm-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg></span><div><b>Real human support</b><small>Setup assistance</small></div></div>
@@ -345,6 +347,7 @@ const CFG={
 
 <section id="trial"><div class="wrap"><div class="c rv"><span class="eyebrow">Free trial</span><h2>Try Tellyro <em>for yourself.</em></h2><p class="sub">Tell us a little about your setup and our team will help you get started.</p></div>
 <form class="glass" id="tf" novalidate><div class="tglow"></div><div id="fields" class="fgrid"><div class="full thead"><b>Free trial</b> Takes about a minute · no payment details needed</div>
+<div class="full trial-note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7.5v.5"/></svg><p>After you submit this form, send us the message shown on screen on WhatsApp or Telegram. We’ll confirm activation.</p></div>
 <div class="fld"><label for="n">Full Name *</label><input id="n" autocomplete="name" maxlength="80" aria-describedby="e-n"><div class="err" id="e-n"></div></div>
 <div class="fld"><label for="em">Email Address *</label><input id="em" type="email" autocomplete="email" maxlength="120" aria-describedby="e-em"><div class="err" id="e-em"></div></div>
 <div class="fld"><label for="co">Country *</label><input id="co" list="cl" autocomplete="off" placeholder="Start typing…" aria-describedby="e-co"><datalist id="cl"></datalist><div class="err" id="e-co"></div></div>
@@ -354,7 +357,6 @@ const CFG={
 <fieldset class="choice" id="fs-ip" aria-describedby="e-ip"><legend>Have you used IPTV before? *</legend><p class="choice-hint">Choose one.</p><div class="segctl" id="ip"></div><div class="err" id="e-ip"></div></fieldset>
 </div>
 <div class="fld full"><button type="button" class="msg-add" id="ms-open" aria-expanded="false" aria-controls="ms-box">Add a message (optional)</button><div class="fld" id="ms-box" hidden><label for="ms">Additional Message (optional)</label><textarea id="ms" rows="3" maxlength="500"></textarea></div></div>
-<div class="full trial-note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7.5v.5"/></svg><p>After submitting, send your request to our team on WhatsApp or Telegram to activate your trial.</p></div>
 <div class="full"><div id="trial-turnstile" hidden aria-label="Security verification"></div><div id="trial-server-error" class="trial-error" role="alert" hidden></div>
 <button class="btn p" type="submit" id="trial-submit" style="width:100%">Request Free Trial</button>
 <p class="hint" style="text-align:center;margin:12px 0 0">How we use your details: <a href="/privacy" style="color:#8dcaff;text-decoration:underline;text-underline-offset:3px">Privacy Policy</a> · <a href="/terms" style="color:#8dcaff;text-decoration:underline;text-underline-offset:3px">Terms of Service</a></p></div>
@@ -398,7 +400,7 @@ const CFG={
 
 <footer><div class="wrap"><div class="fg"><div><a class="logo" href="#home" style="padding:0"><picture><source type="image/webp" srcset="/assets/img/tellyro-logo-300.webp 300w, /assets/img/tellyro-logo-420.webp 420w" sizes="127px"><img class="logo-img" src="/assets/img/tellyro-logo-300.png" width="127" height="34" alt="Tellyro"></picture></a><p>Entertainment made simple, backed by real people.</p></div>
 <div><h4>Explore</h4><a href="#home">Home</a><a href="#pricing">Pricing</a><a href="#why">Features</a><a href="#devices">Devices</a><a href="/blog/">Blog</a></div>
-<div><h4>Support</h4><a href="/installation">Installation Guides</a><a href="https://tellyro.blog/" lang="en">Troubleshooting Blog</a><a href="#faq">Help Center</a><a href="#trial">Free Trial</a><a href="#support" data-ct="wa">WhatsApp</a><a href="#support" data-ct="tg">Telegram</a></div>
+<div><h4>Support</h4><a href="/installation">Installation Guides</a><a href="https://tellyro.blog/" lang="en">Troubleshooting Blog</a><a href="#faq">Help Center</a><a href="#trial">Free Trial</a><a href="/free-trial">How the trial works</a><a href="/pricing">Compare plans</a><a href="#support" data-ct="wa">WhatsApp</a><a href="#support" data-ct="tg">Telegram</a></div>
 <div><h4>Company</h4><a href="/about">About</a><a href="#support">Contact</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a></div></div>
 <div class="bot">© 2026 Tellyro. All rights reserved. Refund requests can be made within the first three days after activation; applicable statutory consumer rights are not affected. <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a>.</div></div></footer>
 

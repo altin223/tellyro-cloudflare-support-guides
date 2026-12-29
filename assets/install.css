@@ -117,3 +117,8 @@ footer .wrap{display:flex;gap:20px;align-items:center;justify-content:space-betw
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile,.btn{transition:none}.tile:hover,.btn:hover{transform:none}}
 .logo img,.brand img{display:block;width:auto;height:34px}.logo picture,.brand picture{display:block}@media(max-width:530px){.logo img,.brand img{height:30px}}
+/* Plan comparison (pricing.html) */
+.plantable{width:100%;border-collapse:collapse;margin:8px 0 18px;font-size:15px}
+.plantable th,.plantable td{border:1px solid var(--line);padding:12px 8px;text-align:center}
+.plantable thead th{background:var(--glass)}
+.plantable a{display:inline-block;padding:6px 4px;font-weight:750;white-space:nowrap}

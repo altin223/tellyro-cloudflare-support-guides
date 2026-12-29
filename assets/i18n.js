@@ -21,6 +21,11 @@ t('a smoother setup.','einen reibungsloseren Start.','yararlı rehberler.','une 
 t('Plain-English help for Fire TV, smart TVs, Google TV, Apple TV and Roku, from app problems to Wi-Fi checks.','Verständliche Hilfe für Fire TV, Smart-TVs, Google TV, Apple TV und Roku, von App-Problemen bis zur WLAN-Prüfung.','Fire TV, akıllı TV’ler, Google TV, Apple TV ve Roku için sade ve anlaşılır yardım: uygulama sorunlarından Wi-Fi kontrollerine kadar.','Une aide claire pour Fire TV, les téléviseurs connectés, Google TV, Apple TV et Roku, des problèmes d’application aux vérifications Wi-Fi.','Ayuda clara para Fire TV, Smart TV, Google TV, Apple TV y Roku, desde problemas con las apps hasta comprobaciones del Wi-Fi.','Aiuto chiaro per Fire TV, smart TV, Google TV, Apple TV e Roku, dai problemi con le app ai controlli del Wi-Fi.');
 t('View all guides','Alle Anleitungen ansehen','Tüm rehberleri gör','Voir tous les guides','Ver todas las guías','Vedi tutte le guide');
 t('Read the guide','Anleitung lesen','Rehberi oku','Lire le guide','Leer la guía','Leggi la guida');
+t('Watch live TV, movies and series','Live-TV, Filme und Serien','Canlı TV, filmler ve diziler','TV en direct, films et séries','TV en directo, películas y series','TV in diretta, film e serie');
+t('on your favorite devices.','auf Ihren Lieblingsgeräten.','en sevdiğiniz cihazlarda.','sur vos appareils préférés.','en tus dispositivos favoritos.','sui tuoi dispositivi preferiti.');
+t('How the trial works','So funktioniert der Test','Deneme nasıl işler?','Comment fonctionne l’essai','Cómo funciona la prueba','Come funziona la prova');
+t('Compare plans','Tarife vergleichen','Paketleri karşılaştır','Comparer les offres','Comparar planes','Confronta i piani');
+t('After you submit this form, send us the message shown on screen on WhatsApp or Telegram. We’ll confirm activation.','Senden Sie uns nach dem Absenden dieses Formulars die angezeigte Nachricht per WhatsApp oder Telegram. Wir bestätigen die Aktivierung.','Formu gönderdikten sonra ekranda gösterilen mesajı WhatsApp veya Telegram üzerinden bize gönderin. Etkinleştirmeyi biz onaylarız.','Après avoir envoyé ce formulaire, envoyez-nous le message affiché à l’écran sur WhatsApp ou Telegram. Nous confirmerons l’activation.','Después de enviar este formulario, envíanos por WhatsApp o Telegram el mensaje que aparece en pantalla. Confirmaremos la activación.','Dopo aver inviato questo modulo, mandaci su WhatsApp o Telegram il messaggio mostrato sullo schermo. Confermeremo l’attivazione.');
 t('Great entertainment.','Beste Unterhaltung.','Harika eğlence.','Un divertissement de qualité.','Gran entretenimiento.','Grande intrattenimento.');
 t('Made easy.','Ganz einfach.','Çok kolay.','En toute simplicité.','Sin complicaciones.','Senza complicazioni.');
 t('Live TV Channels','Live-TV-Sender','Canlı TV kanalları','Chaînes TV en direct','Canales de TV en directo','Canali TV in diretta');
@@ -289,11 +294,11 @@ function apply(lang){
  document.querySelectorAll('#site-lang').forEach(e=>e.value=lang);
  // Animated version wraps heading in per-word spans; rebuild with stable original copy.
  const h1=document.querySelector('#home h1');
- if(h1){const one=dict['Great entertainment.']?.[lang]||'Great entertainment.';const two=dict['Made easy.']?.[lang]||'Made easy.';h1.replaceChildren(document.createTextNode(one+' '));const em=document.createElement('em');em.textContent=two;h1.append(em);}
+ if(h1){const one=dict['Watch live TV, movies and series']?.[lang]||'Watch live TV, movies and series';const two=dict['on your favorite devices.']?.[lang]||'on your favorite devices.';h1.replaceChildren(document.createTextNode(one+' '));const em=document.createElement('em');em.textContent=two;h1.append(em);}
  renderFaq(lang);visit(document.body,lang);
  document.title=document.querySelector('main .card #coming-title') ?
   ({en:'Client Area — Coming Soon | Tellyro',de:'Kundenbereich — Bald verfügbar | Tellyro',tr:'Müşteri Alanı — Çok Yakında | Tellyro',fr:'Espace client — Bientôt disponible | Tellyro',es:'Área de clientes — Muy pronto | Tellyro',it:'Area clienti — In arrivo | Tellyro'}[lang]):
-  ({en:'Tellyro | Live TV, Movies & Series for Europe, UK & USA',de:'Tellyro | Live-TV, Filme & Serien für Europa, UK & USA',tr:'Tellyro | Avrupa, İngiltere ve ABD için Canlı TV',fr:'Tellyro | TV en direct, films et séries en Europe',es:'Tellyro | TV en directo, cine y series en Europa',it:'Tellyro | TV in diretta, film e serie in Europa'}[lang]);
+  ({en:'Live TV, Movies & Series on Your Devices | Tellyro',de:'Live-TV, Filme & Serien auf Ihren Geräten | Tellyro',tr:'Cihazlarınızda Canlı TV, Film ve Dizi | Tellyro',fr:'TV en direct, films et séries sur vos appareils | Tellyro',es:'TV en directo, cine y series en tus dispositivos | Tellyro',it:'TV in diretta, film e serie sui tuoi dispositivi | Tellyro'}[lang]);
  try{localStorage.setItem('tellyro-lang',lang)}catch{}
  translating=false;
 }
